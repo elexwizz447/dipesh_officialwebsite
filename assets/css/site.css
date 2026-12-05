@@ -1,0 +1,264 @@
+/* =====================================================================
+   site.css: layout fixes and styles for the new research blocks.
+   Loaded after the inline styles and Tailwind, so it wins ties.
+   ===================================================================== */
+
+/* ---------- Experience photo rows (Tanahu, Manipal, Prime) ----------
+   Fixed aspect ratios instead of a fixed 230px height, so photos fill
+   their frame instead of floating in black bars. */
+.internship-img-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+.internship-img-wrapper img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  background: #03101a;
+  border: 1px solid rgba(0, 255, 255, 0.25);
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+/* Prime Engineering photos are portrait (3:4), so show them upright */
+.internship-img-row.portrait .internship-img-wrapper img { aspect-ratio: 3 / 4; }
+.internship-img-wrapper .text-xs { margin-top: 0.4rem; }
+/* Drawings and screenshots: show the whole image */
+.internship-img-wrapper img.fit-contain { object-fit: contain; }
+
+/* Large lead photo in an experience card */
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* The wobble on hover made photos hard to look at; a gentle lift instead */
+.shake-on-hover:hover { animation: none; transform: translateY(-2px); }
+
+/* ---------- Generic figure / gallery building blocks ---------- */
+.fig-wide { margin: 0; }
+.fig-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid rgba(0, 255, 255, 0.35);
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+.fig-wide figcaption,
+.media-tile figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: #cbd5e1;
+  text-align: center;
+}
+
+.media-grid { display: grid; gap: 1rem; }
+.media-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.media-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.media-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1024px) {
+  .media-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .media-grid-2, .media-grid-3, .media-grid-4 { grid-template-columns: minmax(0, 1fr); }
+}
+
+.media-tile { margin: 0; }
+.media-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #03101a;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  border-radius: 6px;
+  cursor: zoom-in;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.media-tile img:hover { transform: translateY(-2px); border-color: var(--accent-cyan); }
+/* Charts and diagrams: white card, whole image visible */
+.media-tile.chart img { object-fit: contain; background: #fff; padding: 4px; }
+.media-tile.tall img { aspect-ratio: 1 / 1; }
+.media-tile figcaption b { color: #e2f9ff; }
+
+/* Carousel of figures inside the VSM block */
+.fig-carousel { height: 260px; background: #fff; }
+.fig-carousel .carousel-item img { cursor: zoom-in; }
+
+/* ---------- Stats, facts, chips ---------- */
+.stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.stat {
+  padding: 0.6rem 0.5rem;
+  border: 1px solid rgba(0, 255, 255, 0.25);
+  border-radius: 6px;
+  background: rgba(0, 212, 255, 0.06);
+  text-align: center;
+}
+.stat b { display: block; font-family: 'Orbitron', monospace; font-size: 0.95rem; color: var(--accent-cyan); }
+.stat span { display: block; margin-top: 0.2rem; font-size: 0.72rem; line-height: 1.25; color: #cbd5e1; }
+@media (max-width: 480px) { .stat-row { grid-template-columns: minmax(0, 1fr); } }
+
+.big-stat { flex: 0 0 190px; }
+.big-stat b { display: block; font-size: 3.4rem; line-height: 1; color: var(--success-green); text-shadow: 0 0 20px rgba(0, 255, 136, 0.4); }
+.big-stat span { display: block; margin-top: 0.5rem; font-size: 0.95rem; }
+.big-stat small { display: block; margin-top: 0.5rem; font-size: 0.78rem; color: #9ca3af; }
+@media (max-width: 768px) { .big-stat { flex-basis: auto; } }
+
+.big-number { font-size: 1.7rem; font-weight: 700; color: var(--success-green); margin-bottom: 0.2rem; }
+
+.fact {
+  padding: 0.7rem 0.8rem;
+  border-left: 2px solid var(--success-green);
+  background: rgba(0, 255, 136, 0.06);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.fact span { display: block; font-size: 0.68rem; letter-spacing: 0.12em; color: var(--success-green); margin-bottom: 0.2rem; }
+
+.chip-row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip {
+  display: inline-block;
+  padding: 0.22rem 0.6rem;
+  font-size: 0.74rem;
+  border: 1px solid rgba(0, 255, 136, 0.45);
+  border-radius: 999px;
+  background: rgba(0, 255, 136, 0.07);
+  color: #d1fae5;
+}
+
+/* ---------- Lists ---------- */
+.spec-list { list-style: none; padding: 0; margin: 0; }
+.spec-list li { padding: 0.5rem 0; border-bottom: 1px dashed rgba(255, 107, 0, 0.3); font-size: 0.85rem; line-height: 1.4; }
+.spec-list li:last-child { border-bottom: 0; }
+.spec-list span { display: block; font-family: 'Orbitron', monospace; font-size: 0.66rem; letter-spacing: 0.1em; color: var(--warning-amber); }
+
+.step-list { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+.step-list li { position: relative; padding-left: 2rem; margin-bottom: 0.6rem; font-size: 0.85rem; line-height: 1.45; }
+.step-list li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute; left: 0; top: 0.05rem;
+  width: 1.4rem; height: 1.4rem;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Orbitron', monospace; font-size: 0.7rem;
+  color: #000; background: var(--warning-amber); border-radius: 50%;
+}
+
+.reason-list { list-style: none; padding: 0; margin: 0; counter-reset: reason; }
+.reason-list li { position: relative; padding-left: 2.2rem; margin-bottom: 0.8rem; font-size: 0.88rem; line-height: 1.45; }
+.reason-list li::before {
+  counter-increment: reason;
+  content: counter(reason);
+  position: absolute; left: 0; top: -0.1rem;
+  font-family: 'Orbitron', monospace; font-size: 1.3rem; color: var(--success-green);
+}
+.reason-list b { color: #e2f9ff; }
+
+/* ---------- Sorter flow ---------- */
+.flow { display: flex; align-items: stretch; gap: 0.5rem; flex-wrap: wrap; }
+.flow-box, .flow-out {
+  flex: 1 1 180px;
+  padding: 0.75rem;
+  border: 1px solid rgba(0, 255, 255, 0.35);
+  border-radius: 6px;
+  background: rgba(0, 212, 255, 0.05);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.flow-box span { display: block; font-size: 0.66rem; letter-spacing: 0.1em; color: var(--accent-cyan); margin-bottom: 0.25rem; }
+.flow-box.warn { border-color: rgba(255, 107, 0, 0.6); background: rgba(255, 107, 0, 0.07); }
+.flow-box.warn span { color: var(--warning-amber); }
+.flow-arrow { display: flex; align-items: center; color: var(--accent-cyan); font-size: 1.3rem; }
+.flow-out { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 0.6rem; align-items: center; }
+.flow-out .out { font-size: 0.68rem; padding: 0.2rem 0.5rem; border-radius: 4px; text-align: center; color: #000; font-weight: 700; }
+.flow-out .reuse { background: #3b82f6; color: #fff; }
+.flow-out .retest { background: #d1d5db; }
+.flow-out .recycle { background: #f97316; }
+.flow-out small { font-size: 0.74rem; color: #cbd5e1; }
+@media (max-width: 900px) {
+  .flow { flex-direction: column; }
+  .flow-arrow { justify-content: center; transform: rotate(90deg); }
+}
+
+/* ---------- Data table ---------- */
+.table-scroll { overflow-x: auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.data-table th, .data-table td { padding: 0.45rem 0.6rem; text-align: left; border-bottom: 1px solid rgba(0, 255, 255, 0.15); vertical-align: top; }
+.data-table th { font-family: 'Orbitron', monospace; font-size: 0.7rem; letter-spacing: 0.08em; color: var(--accent-cyan); }
+.data-table td:first-child { color: #9ca3af; white-space: nowrap; }
+.data-table .group-row td { color: var(--warning-amber); font-weight: 600; background: rgba(255, 107, 0, 0.07); white-space: normal; }
+
+/* ---------- Publications ---------- */
+.pub-card {
+  margin: 0 auto 3.5rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  border-radius: 10px;
+  background: rgba(0, 20, 40, 0.55);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.1);
+}
+.pub-heading { font-size: 1rem; letter-spacing: 0.2em; color: var(--accent-cyan); margin-bottom: 1rem; }
+.pub-list { list-style: none; padding: 0; margin: 0; }
+.pub-list li { display: flex; gap: 0.9rem; align-items: flex-start; padding: 0.7rem 0; border-top: 1px solid rgba(0, 255, 255, 0.12); }
+.pub-list li:first-child { border-top: 0; }
+.pub-list p { font-size: 0.92rem; line-height: 1.5; }
+.pub-tag {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--accent-cyan);
+  border-radius: 4px;
+  color: var(--accent-cyan);
+}
+.pub-link { color: var(--accent-cyan); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+/* ---------- Nav CV link ---------- */
+.nav-cv { border: 1px solid var(--accent-cyan); border-radius: 4px; }
+
+/* Buttons that only appeared on hover: show them on touch screens too */
+@media (pointer: coarse) { .hover-reveal { opacity: 1 !important; } }
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .data-stream { display: none; }
+}
+
+/* Smaller hero background on phones (matches the preload in <head>) */
+@media (max-width: 768px) {
+  #hero .hero-background-box { background-image: url("../../graphics/web/cover9-800.webp"); }
+}
+
+/* Hero tagline sits on a busy photo collage: give it a dark backing so it reads on any photo */
+#hero .hero-subtitle {
+  display: inline-block;
+  color: #e6f7ff;
+  font-weight: 600;
+  text-shadow: none;
+  background: rgba(0, 12, 22, 0.62);
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  border-radius: 6px;
+  padding: 0.35rem 0.9rem;
+}
+
+/* Phones: the hero already has a Download CV button, so keep the top bar to two rows */
+@media (max-width: 640px) {
+  .nav-cv { display: none; }
+}
+
+/* Phones: let section titles use the full width; the status badge drops to its own line */
+@media (max-width: 768px) {
+  .research-heading { flex: 1 1 calc(100% - 64px); }
+  .research-status { margin-left: auto; }
+  .research-title { font-size: 1.15rem; }
+}
