@@ -262,7 +262,7 @@
       width: 2px;
       height: 300px;
       background: linear-gradient(to bottom, transparent, var(--accent-cyan), transparent);
-      animation: dataStream 4s infinite linear;
+      animation: dataStream 11s infinite linear;
       pointer-events: none;
       z-index: 0;
     }
@@ -886,9 +886,9 @@
   <!-- ====================== NAVIGATION ====================== -->
   <nav class="nav-container">
     <div class="nav-links">
-      <a href="#education" class="nav-item orbitron">EDUCATION</a>
       <a href="#aerospace" class="nav-item orbitron">RESEARCH</a>
       <a href="#internship" class="nav-item orbitron">EXPERIENCE</a>
+      <a href="#education" class="nav-item orbitron">EDUCATION</a>
       <a href="#teaching" class="nav-item orbitron">WORKSHOPS/TEACHING</a>
       <a href="#awards" class="nav-item orbitron">AWARDS/GRANTS</a>
       <a href="#contact" class="nav-item orbitron">CONTACT</a>
@@ -962,7 +962,7 @@
           </a>
         </div>
 
-        <a href="#education" class="hero-scroll orbitron" aria-label="Scroll down">
+        <a href="#aerospace" class="hero-scroll orbitron" aria-label="Scroll down">
           <span>SCROLL</span>
           <span class="hero-scroll-arrow"></span>
         </a>
@@ -1341,326 +1341,699 @@
   </style>
 
 
-  <!-- ====================== EDUCATION / SCHOLARSHIPS / FUNDING ====================== -->
-  <section id="education" class="section">
+  <!-- ====================== RESEARCH / PUBLICATIONS ====================== -->
+  <section id="aerospace" class="section aerospace-bg">
     <div class="max-w-7xl mx-auto" style="width:100%">
-      <h2 class="orbitron section-title-edu">
-        <span class="status-indicator-edu status-active-edu"></span>
-        EDUCATION &amp; FUNDING
+      <h2 class="orbitron text-4xl font-bold text-center mb-12">
+        <span class="status-indicator status-active"></span>RESEARCH &amp; PUBLICATIONS
       </h2>
 
-      <div class="education-container-box">
+      <!-- ===== PUBLICATIONS ===== -->
+      <div class="pub-card" id="publications">
+        <h3 class="orbitron pub-heading">PUBLICATIONS</h3>
+        <ol class="pub-list">
+          <li>
+            <span class="pub-tag orbitron">C1</span>
+            <div class="pub-body">
+            <p><strong>D. Poudel</strong>, B. Sapkota, S. Gautam, K. Upadhyay and S. Dhami, “Virtual Synchronous Machine Control of an Islanded Grid-Forming Inverter Under a Load Step and a Line-to-Ground Fault,” in <em>Proceedings of the 19th IOE Graduate Conference (IOEGC 19)</em>, Institute of Engineering, Tribhuvan University, Nepal, 2026.</p>
+            <div class="pub-actions">
+              <a href="./assets/papers/Poudel_IOEGC19_VSM_grid-forming_inverter.pdf" target="_blank" rel="noopener" class="pub-btn orbitron">READ ARTICLE (PDF)</a>
+              <a href="#vsm-research" class="pub-link">Summary below</a>
+            </div>
+            </div>
+          </li>
+          <li>
+            <span class="pub-tag orbitron">C2</span>
+            <div class="pub-body">
+            <p><strong>D. Poudel</strong> and B. R. Tiwari, “ANFIS-Based Control of Combined AVR and LFC Systems in Low-Inertia Power Systems,” in <em>Proceedings of the EGEN Conference 2024</em>, Department of Electrical Engineering, Institute of Engineering, Tribhuvan University, Nepal, 2024.</p>
+            <div class="pub-actions">
+              <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request%3A%20ANFIS%20AVR-LFC%20paper%20(EGEN%202024)" class="pub-btn orbitron">REQUEST ARTICLE</a>
+              <a href="#anfis-research" class="pub-link">Summary below</a>
+            </div>
+            </div>
+          </li>
+        </ol>
+      </div>
 
-        <!-- ---------- GROUP 1 : DEGREES ---------- -->
-        <div class="edu-group-head">
-          <span class="edu-group-rule"></span>
-          <h3 class="edu-group-title orbitron">ACADEMIC DEGREES</h3>
-          <span class="edu-group-rule"></span>
+
+      <!-- ===== RESEARCH 01 : AI DATA CENTER POWER SYSTEMS ===== -->
+      <div class="research-block">
+        <div class="research-header">
+          <span class="research-index orbitron">01</span>
+          <div class="research-heading">
+            <h3 class="research-title orbitron">AI Data Center Power Systems</h3>
+            <p class="research-sub">The next frontier in electrical engineering — an end-to-end model from AI inference demand to data-center power.</p>
+          </div>
+          <span class="research-status orbitron">ONGOING</span>
         </div>
 
-        <div class="edu-grid">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+        <!-- LEFT: BIG SVG + TEXT BELOW (2-column span) -->
+        <div class="lg:col-span-2 project-card hologram rounded-xl overflow-hidden shadow-lg" style="border-color:var(--accent-cyan)">
+          <h3 class="orbitron text-xl font-bold p-4" style="color:var(--warning-amber)">
+            PROPOSED RESEARCH OVERVIEW (MUST SEE)
+          </h3>
 
-          <div class="edu-card">
-            <div class="edu-logo-box">
-              <img loading="lazy" decoding="async" src="./graphics/web/ioelogo-320.webp" width="320" height="359" alt="Institute of Engineering" class="edu-logo">
-            </div>
-            <div class="edu-body">
-              <div class="edu-meta">
-                <span class="edu-tag orbitron">Degree</span>
-                <span class="edu-period orbitron">2022 – 2026 · Completed</span>
-              </div>
-              <h4 class="edu-title orbitron">B.E. Electrical Engineering</h4>
-              <p class="edu-institution">Institute of Engineering — Pashchimanchal Campus</p>
-              <div class="edu-divider"></div>
-              <p class="edu-award orbitron">IOE Merit Entrance Scholarship</p>
-              <p class="edu-note">Top 10% nationwide in the IOE entrance examination, held for the full four-year programme. Graduated with 74.2% (First Division), among the top five in the batch.</p>
-              <p class="edu-note"><strong>Thesis:</strong> Virtual synchronous machine control of a battery-backed grid-forming inverter. Supervisor: Asst. Prof. Sandeep Dhami.</p>
-            </div>
+          <div class="mb-4 px-4 relative group">
+            <img loading="lazy" decoding="async"
+              src="./graphics/flowchart.svg"
+              alt="Proposed Research Overview"
+              class="w-full h-96 object-contain rounded-lg cursor-pointer shadow-xl"
+              style="border:2px solid var(--accent-cyan)"
+              onclick="openModal('./graphics/flowchart.svg', 'Proposed Research Overview')">
+
+            <a href="https://drive.google.com/drive/folders/1N7VXrFdC2EGq7-viFh-1LktTYQpCBt3P" target="_blank" rel="noopener"
+               class="absolute top-6 right-6 bg-white/20 backdrop-blur-md hover:bg-white/40 text-white px-5 py-3 rounded-xl text-sm font-bold hover-reveal opacity-0 group-hover:opacity-100 focus:opacity-100 transition-all duration-300 flex items-center gap-2 shadow-xl">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.67 3.64L12 8.55l3.33-4.91L22 13.64l-9.67 6.45L2.67 13.64 8.67 3.64z"/></svg>
+              View Image on Google Drive
+            </a>
           </div>
 
-          <div class="edu-card">
-            <div class="edu-logo-box">
-              <img loading="lazy" decoding="async" src="./graphics/web/soslogo-320.webp" width="320" height="251" alt="SOS Hermann Gmeiner" class="edu-logo">
-            </div>
-            <div class="edu-body">
-              <div class="edu-meta">
-                <span class="edu-tag orbitron">Higher Secondary</span>
-                <span class="edu-period orbitron">2019 – 2021</span>
-              </div>
-              <h4 class="edu-title orbitron">Higher Secondary (+2), Mathematics &amp; Science</h4>
-              <p class="edu-institution">SOS Hermann Gmeiner Higher Secondary School</p>
-              <div class="edu-divider"></div>
-              <p class="edu-award orbitron">Academic Excellence Scholarship</p>
-              <p class="edu-note">Awarded for sustained academic standing across the programme.</p>
-            </div>
+          <div class="px-6 pb-6 text-sm space-y-3 text-gray-300">
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Developed an end-to-end workflow linking AI inference demand, compute workload, batching behavior, and data-center power.</p>
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Corrected legacy static assumptions by incorporating regional diurnal curves, task-level FLOP intensities, dynamic batching, MFU behavior, and utilization-driven facility loads.</p>
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Integrated all modeling stages into one coherent request-to-power analytical framework.</p>
           </div>
 
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 pb-6">
+            <!-- WORK COMPLETED with Carousel -->
+            <div class="p-5 rounded-lg" style="background:rgba(0,255,136,0.1);border:1px solid var(--success-green)">
+              <h4 class="text-sm font-bold mb-3" style="color:var(--success-green)">GLOBAL AGGREGATE SECTION COMPLETED</h4>
+
+              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
+                <div class="carousel-container" id="work-carousel" style="transform: translateX(0%);">
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/web/fig1-800.webp" srcset="./graphics/web/fig1-800.webp 800w, ./graphics/web/fig1-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="417" alt="Fitting curve from literature" class="cursor-pointer" onclick="openModal('./graphics/web/fig1-1600.webp', 'Target vs Fitted Curve')">
+                  </div>
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/web/fig3-800.webp" srcset="./graphics/web/fig3-800.webp 800w, ./graphics/web/fig3-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="394" alt="Canonical Curve" class="cursor-pointer" onclick="openModal('./graphics/web/fig3-1600.webp', 'Mathematically Modeled Canonical Curve')">
+                  </div>
+                </div>
+                <button onclick="slideCarousel('work-carousel', -1)" class="carousel-btn prev">‹</button>
+                <button onclick="slideCarousel('work-carousel', 1)" class="carousel-btn next">›</button>
+              </div>
+
+              <p class="text-xs text-center text-gray-300 mb-3">Diurnal Canonical Curve</p>
+
+              <div class="text-xs space-y-2 text-gray-300">
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Created a 24-hour canonical inference curve using baseline + Gaussian peaks with periodic normalization.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Applied regional weights and time-zone shifts to construct the global demand profile R_global(t).</p>
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> This global aggregate inference curve will be used as input to the power compute layer yielding r(t).</p>
+              </div>
+            </div>
+
+            <!-- DETAILED EXPLANATION with Carousel -->
+            <div class="p-5 rounded-lg" style="background:rgba(128,0,128,0.1);border:1px solid #9333ea">
+              <h4 class="text-sm font-bold mb-3" style="color:#c084fc">Phase 2 (Inference ✅ → Hardware Utilization (Task brkdwn, MFU, Batching) → Dynamic Power Modeling)</h4>
+
+              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
+                <div class="carousel-container" id="explanation-carousel" style="transform: translateX(0%);">
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/web/fig5-800.webp" srcset="./graphics/web/fig5-800.webp 800w, ./graphics/web/fig5-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="395" alt="Developed Global aggregate curve" class="cursor-pointer" onclick="openModal('./graphics/web/fig5-1600.webp', 'Global aggregate curve')">
+                  </div>
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/web/fig4-800.webp" srcset="./graphics/web/fig4-800.webp 800w, ./graphics/web/fig4-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="709" alt="Regional Magnitude and Timeshift" class="cursor-pointer" onclick="openModal('./graphics/web/fig4-1600.webp', 'Regional Contribution (magnitude + time shift)')">
+                  </div>
+                </div>
+                <button onclick="slideCarousel('explanation-carousel', -1)" class="carousel-btn prev">‹</button>
+                <button onclick="slideCarousel('explanation-carousel', 1)" class="carousel-btn next">›</button>
+              </div>
+
+              <p class="text-xs text-center text-gray-300 mb-3">Results Upto Now (Global Aggregate)</p>
+
+              <div class="text-xs space-y-2 text-gray-300">
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Mapping regional request rates to per-task FLOPs, batch formation, and MFU-driven GPU-second requirements.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Deriving hardware utilization and associated dynamic GPU cluster power including thermal and facility overheads.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Developing a fully time-resolved compute-to-power conversion model.</p>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- ---------- GROUP 2 : FUNDING ---------- -->
-        <div class="edu-group-head edu-group-head-fund">
-          <span class="edu-group-rule"></span>
-          <h3 class="edu-group-title orbitron">RESEARCH FUNDING &amp; PRIZES</h3>
-          <span class="edu-group-rule"></span>
-        </div>
+        <!-- RIGHT COLUMN -->
+        <div class="grid grid-cols-1 gap-6 auto-rows-min">
 
-        <div class="edu-grid">
-
-          <div class="edu-card edu-card-fund">
-            <div class="edu-logo-box">
-              <img loading="lazy" decoding="async" src="./graphics/web/undp1.1-320.webp" width="320" height="156" alt="UNDP GCRU" class="edu-logo">
-            </div>
-            <div class="edu-body">
-              <div class="edu-meta">
-                <span class="edu-tag orbitron">Research Grant</span>
-                <span class="edu-period orbitron">2025</span>
-              </div>
-              <h4 class="edu-title orbitron">UNDP GCRU Research Grant</h4>
-              <p class="edu-institution">Green Job Creation Through Recycling &amp; Upcycling in Pokhara</p>
-              <div class="edu-divider"></div>
-              <p class="edu-amount orbitron">NPR 2.5 Million </p>
-              <p class="edu-note">Awarded as Research Lead to establish a Battery Innovation Lab for second-life EV battery research.</p>
-            </div>
+          <div class="project-card hologram rounded-xl p-5" style="border-color:var(--accent-cyan)">
+            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--warning-amber)">
+              Simplified Global Aggregate Inference Modeling Assumption
+            </h3>
+            <p class="text-sm leading-relaxed text-gray-300">
+              For simplification, this model uses a global aggregate traffic curve by assuming a summed worldwide inference load routed to a single AI data center—an approximation that remains acceptable because AI data centers are few, geographically clustered, and the curve serves only as input to the downstream power-intensity layer.
+            </p>
           </div>
 
-          <div class="edu-card edu-card-fund">
-            <div class="edu-logo-box">
-              <img loading="lazy" decoding="async" src="./graphics/web/startuplogo1.1-320.webp" width="288" height="151" alt="US–Nepal Startup Weekend" class="edu-logo">
-            </div>
-            <div class="edu-body">
-              <div class="edu-meta">
-                <span class="edu-tag orbitron">Competition Prize</span>
-                <span class="edu-period orbitron">2026</span>
+          <div class="project-card rounded-xl overflow-hidden shadow-lg flex flex-col" style="border-color:var(--accent-cyan)">
+            <h3 class="orbitron text-lg font-bold p-3" style="color:var(--success-green)">
+              More Info — 1. Paper Snippet 2. Detailed Table
+            </h3>
+
+            <div class="flex-1 p-3 flex items-center justify-center relative group" style="min-height:400px;background:rgba(255,255,255,0.05)">
+              <div class="relative overflow-hidden w-full rounded" style="height:380px">
+                <div class="carousel-container" id="table-carousel" style="transform: translateX(0%);">
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/web/tablefinal2-800.webp" srcset="./graphics/web/tablefinal2-800.webp 800w, ./graphics/web/tablefinal2-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="1088" alt="Research Paper (Not Published)" class="cursor-pointer" onclick="openModal('./graphics/web/tablefinal2-1600.webp', 'Research Paper (Not Published)')">
+                  </div>
+                  <div class="carousel-item">
+                    <img loading="lazy" decoding="async" src="./graphics/tablefinal.svg" alt="Design Explanation" class="cursor-pointer" onclick="openModal('./graphics/tablefinal.svg', 'Detailed Explanation')">
+                  </div>
+                </div>
+                <button onclick="slideCarousel('table-carousel', -1)" class="carousel-btn prev">‹</button>
+                <button onclick="slideCarousel('table-carousel', 1)" class="carousel-btn next">›</button>
               </div>
-              <h4 class="edu-title orbitron">US–Nepal Startup Weekend Challenge</h4>
-              <p class="edu-institution">US Embassy-backed national startup competition</p>
-              <div class="edu-divider"></div>
-              <p class="edu-amount orbitron">NPR 2,00,000</p>
-              <p class="edu-note">First runner-up, 2nd of 283 startups, for the commercialization pathway of retired EV battery packs.</p>
             </div>
+
+            <div class="px-4 pb-4 text-xs space-y-2 text-gray-300">
+              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Accurate time-varying inference-driven AI data-center power demand for planning and integration.</p>
+              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Improved hardware provisioning, grid-stability assessment, active harmonic filtering, and PQ risk modeling.</p>
+            </div>
+
+            <p class="text-xs text-center italic text-gray-300 px-3 pb-3">
+              Note: Please view the flowchart for a clear understanding.
+            </p>
           </div>
 
+          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request AI Data Center Research Report"
+             class="block bg-[var(--primary-blue)] text-black px-4 py-2 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
+            Request Research Report
+          </a>
         </div>
       </div>
+
+      </div><!-- /research 01 -->
+
+   <!-- ===== RESEARCH 02 : SECOND-LIFE EV BATTERIES (FULLY CHARGED NEPAL + BATTERY INNOVATION LAB) ===== -->
+      <div class="research-block research-block-green" id="battery-research">
+        <div class="research-header">
+          <span class="research-index orbitron">02</span>
+          <div class="research-heading">
+            <h3 class="research-title orbitron">Second-Life EV Batteries: Fully Charged Nepal &amp; Battery Innovation Lab</h3>
+            <p class="research-sub">Research Lead. Testing, grading and reusing Nepal's retired EV batteries at the lab we opened at IOE Pashchimanchal Campus in February 2026.</p>
+          </div>
+          <span class="research-status orbitron">ONGOING</span>
+        </div>
+
+        <!-- Row A: the two key boxes -->
+        <div class="feature-row mb-8">
+          <div class="project-card feature-card" style="border-color:var(--success-green)">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">GRADUATE RESEARCH TOPIC</h3>
+            <figure class="feature-figure">
+              <img loading="lazy" decoding="async" src="./graphics/web/grad_research_topic-800.webp" srcset="./graphics/web/grad_research_topic-800.webp 800w, ./graphics/web/grad_research_topic-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="450" alt="Graduate research topic: Second-Life EV Battery Research, Dipesh Poudel, with the Fully Charged Nepal team on screen" onclick="openModal('./graphics/web/grad_research_topic-1600.webp', 'Graduate research topic: Second-Life EV Battery Research')">
+            </figure>
+          </div>
+
+          <div class="project-card feature-card" style="border-color:var(--success-green)">
+            <h3 class="orbitron text-xl font-bold mb-3" style="color:var(--success-green)">FULLY CHARGED NEPAL</h3>
+            <p class="funding-highlight"><span class="orbitron">ACQUIRED FUNDING</span>NPR 2.5 Million · GCRU Project</p>
+            <figure class="feature-figure logos">
+              <img loading="lazy" decoding="async" src="./graphics/web/fcn_partners_logos-800.webp" width="559" height="720" alt="Fully Charged Nepal and its partners: Government of Nepal, Pokhara Metropolitan City, KOICA, UNDP, Business Promotion Center, Pokhara Technical School, Impact Hub Kathmandu, ElectriVa, Omoda Jaecoo, IOE Pashchimanchal Campus and Gandaki University" onclick="openModal('./graphics/web/fcn_partners_logos-1600.webp', 'Fully Charged Nepal and its partners')">
+            </figure>
+          </div>
+        </div>
+
+        <!-- Row B: the lab, and Fully Charged Nepal in detail -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+          <div class="lg:col-span-2 project-card" style="border-color:var(--success-green)">
+            <div class="hud-corner tl"></div>
+            <div class="hud-corner tr"></div>
+            <div class="hud-corner bl"></div>
+            <div class="hud-corner br"></div>
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">BATTERY INNOVATION LAB</h3>
+            <p class="text-sm mb-4">Department of Electrical Engineering, IOE Pashchimanchal Campus. Opened in February 2026 under an MoU with the campus, and visited by Minister Mahabir Pun.</p>
+            <div class="media-grid media-grid-3">
+              <figure class="media-tile tall">
+                <img loading="lazy" decoding="async" src="./graphics/web/bil_team-800.webp" srcset="./graphics/web/bil_team-800.webp 800w, ./graphics/web/bil_team-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="413" alt="The Battery Innovation Lab team with faculty at the opening" onclick="openModal('./graphics/web/bil_team-1600.webp', 'Battery Innovation Lab team and faculty, IOE Pashchimanchal Campus')">
+                <figcaption>Lab team and faculty at the opening</figcaption>
+              </figure>
+              <figure class="media-tile tall">
+                <img loading="lazy" decoding="async" src="./graphics/web/bil_opening-800.webp" srcset="./graphics/web/bil_opening-800.webp 800w, ./graphics/web/bil_opening-1600.webp 1107w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="413" alt="Signing the Battery Innovation Lab banner at the opening" onclick="openModal('./graphics/web/bil_opening-1600.webp', 'Opening of the Battery Innovation Lab, February 2026')">
+                <figcaption>Opening, February 2026</figcaption>
+              </figure>
+              <figure class="media-tile tall">
+                <img loading="lazy" decoding="async" src="./graphics/web/bil2-800.webp" srcset="./graphics/web/bil2-800.webp 800w, ./graphics/web/bil2-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="600" alt="Visitors at the Battery Innovation Lab" onclick="openModal('./graphics/web/bil2-1600.webp', 'Battery Innovation Lab')">
+                <figcaption>Inside the lab</figcaption>
+              </figure>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5">
+              <div class="fact"><span class="orbitron">PURPOSE</span>Give undergraduate students early access to battery research.</div>
+              <div class="fact"><span class="orbitron">RESOURCES</span>Paid internships, test equipment and retired EV batteries.</div>
+              <div class="fact"><span class="orbitron">ESTABLISHED</span>MoU with the campus, February 2026.</div>
+            </div>
+          </div>
+
+          <div class="project-card hologram" style="border-color:var(--success-green)">
+            <h3 class="orbitron text-lg font-bold mb-3" style="color:var(--warning-amber)">ABOUT FULLY CHARGED NEPAL</h3>
+            <p class="text-sm mb-3">A social enterprise in Pokhara closing the loop on electric mobility. We collect, test and repurpose mid-life EV batteries into modular, affordable energy storage, and recycle responsibly at end of life. I am a founding member and lead its research wing.</p>
+            <dl class="detail-list">
+              <dt class="orbitron">VISION 2032</dt>
+              <dd>A mature second-life battery ecosystem in Nepal that extends EV battery life from about 8 years to 12–15 years, cuts import dependency and powers rural communities.</dd>
+              <dt class="orbitron">PARTNERSHIPS</dt>
+              <dd>Business-to-business links with EV makers and charging networks, including BYD workshops, Ather, Aircharger and ElectriVa, for access to retired batteries and new markets.</dd>
+              <dt class="orbitron">GCRU PROGRAMME</dt>
+              <dd>Run by UNDP Nepal with KOICA and Pokhara Metropolitan City. 13 entrepreneurs completed four months of incubation with Impact Hub Kathmandu, and six were chosen for advanced support. Our NPR 2.5 million (about USD 18,000) in technical and equipment support was announced on 17 October 2025.</dd>
+              <dt class="orbitron">RECOGNITION</dt>
+              <dd>First runner-up, US–Nepal Startup Weekend Challenge 2026: 2nd of 283 startups.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Row C: research workflow -->
+        <div class="project-card mb-8" style="border-color:var(--success-green)">
+          <h3 class="orbitron text-xl font-bold mb-2" style="color:var(--accent-cyan)">FROM RETIRED PACK TO SECOND-LIFE PACK</h3>
+          <p class="text-sm text-gray-300 mb-5">How a retired EV battery moves through the lab.</p>
+          <div class="media-grid media-grid-4">
+            <figure class="media-tile">
+              <img loading="lazy" decoding="async" src="./graphics/web/bil_thermal_diagnosis-800.webp" width="666" height="393" alt="Thermal image of a battery pack during preliminary diagnosis" onclick="openModal('./graphics/web/bil_thermal_diagnosis-1600.webp', 'Step 1: battery pack preliminary diagnosis with thermal imaging')">
+              <figcaption><b>1. Pack diagnosis.</b> Thermal imaging and pack-level checks on arrival.</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img loading="lazy" decoding="async" src="./graphics/web/bil_cycler-800.webp" srcset="./graphics/web/bil_cycler-800.webp 800w, ./graphics/web/bil_cycler-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="800" alt="Battery cycler connected to a laptop for cell analysis" onclick="openModal('./graphics/web/bil_cycler-1600.webp', 'Step 2: cell analysis on a battery cycler')">
+              <figcaption><b>2. Cell analysis.</b> Capacity, resistance and self-discharge on a battery cycler.</figcaption>
+            </figure>
+            <figure class="media-tile chart">
+              <img loading="lazy" decoding="async" src="./graphics/web/bil_sorter-800.webp" srcset="./graphics/web/bil_sorter-800.webp 800w, ./graphics/web/bil_sorter-1600.webp 1040w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="345" alt="Sorter output for a typical cell, showing the logistic-regression score" onclick="openModal('./graphics/bil_sorter_animation.gif', 'Step 3: first-pass sorter. A typical cell ageing from 200 to 3,000 equivalent full cycles')">
+              <figcaption><b>3. Sorting.</b> A two-stage model decides reuse, retest or recycle. Tap to see a cell age.</figcaption>
+            </figure>
+            <figure class="media-tile">
+              <img loading="lazy" decoding="async" src="./graphics/web/bil_pack_bms-800.webp" width="666" height="393" alt="Second-life battery pack with a custom BMS board" onclick="openModal('./graphics/web/bil_pack_bms-1600.webp', 'Step 4: second-life pack with custom BMS and cell balancing')">
+              <figcaption><b>4. New packs.</b> Smaller second-life packs with a custom BMS and cell balancing.</figcaption>
+            </figure>
+          </div>
+
+          <div class="flow mt-6" aria-label="First-pass sorter architecture">
+            <div class="flow-box"><span class="orbitron">SIX INTAKE CHECKS</span>SOH, DC resistance, self-discharge, arrival OCV, temperature rise under load, BMS cycle count</div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-box warn"><span class="orbitron">STAGE 1: SAFETY GATE</span>Fixed rule. Severe over-discharge or fast self-discharge goes straight to recycling.</div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-box"><span class="orbitron">STAGE 2: LOGISTIC REGRESSION</span>Scores the cells that pass</div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-out">
+              <span class="out reuse orbitron">REUSE</span><small>cleared for second life</small>
+              <span class="out retest orbitron">RETEST</span><small>extended HPPC and EIS</small>
+              <span class="out recycle orbitron">RECYCLE</span><small>material recovery</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row D: our researches, outreach activities (auto-sliding, with captions) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-6">
+          <div class="project-card" style="border-color:var(--success-green)">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">OUR RESEARCHES</h3>
+            <div class="relative overflow-hidden rounded-lg cap-carousel" style="border:1px solid rgba(0,255,136,0.45)">
+              <div class="carousel-container" id="research-carousel" style="transform: translateX(0%);">
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/fig12-800.webp" srcset="./graphics/web/fig12-800.webp 800w, ./graphics/web/fig12-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="533" alt="Second-life degradation trajectories for four end uses" onclick="openModal('./graphics/web/fig12-1600.webp', 'Trajectories for four end uses, each with its own retirement threshold')">
+                  <figcaption class="slide-cap">Trajectories for four end uses (EV rickshaw, peak-shaving storage, telecom backup, solar street lighting), each with its own retirement threshold.</figcaption>
+                </figure>
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/lfp_vs_nmc_soh-800.webp" srcset="./graphics/web/lfp_vs_nmc_soh-800.webp 800w, ./graphics/web/lfp_vs_nmc_soh-1600.webp 1536w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="533" alt="State of health against cycles for LFP and NMC cells" onclick="openModal('./graphics/web/lfp_vs_nmc_soh-1600.webp', 'LFP keeps a higher state of health for longer than NMC, with a later knee point')">
+                  <figcaption class="slide-cap">Why LFP: it holds its state of health longer than NMC, with a later knee point, which suits stationary second life.</figcaption>
+                </figure>
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/lfp_ocv_soc-800.webp" srcset="./graphics/web/lfp_ocv_soc-800.webp 800w, ./graphics/web/lfp_ocv_soc-1600.webp 936w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="409" alt="Open-circuit voltage against state of charge for an NMC and an LFP cell" onclick="openModal('./graphics/web/lfp_ocv_soc-1600.webp', 'OCV vs SOC for an LG MJ1 (NMC) and a CATL 280 Ah (LFP) cell. Plot: Dipesh Poudel')">
+                  <figcaption class="slide-cap">The problem: an LFP cell's voltage barely moves between 20% and 80% charge, so we use ICA, HPPC, relaxation and DC resistance tests instead.</figcaption>
+                </figure>
+              </div>
+              <button onclick="slideCarousel('research-carousel', -1)" class="carousel-btn prev" aria-label="Previous slide">‹</button>
+              <button onclick="slideCarousel('research-carousel', 1)" class="carousel-btn next" aria-label="Next slide">›</button>
+            </div>
+          </div>
+
+          <div class="project-card hologram" style="border-color:var(--success-green)">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">OUTREACH ACTIVITIES</h3>
+            <div class="relative overflow-hidden rounded-lg cap-carousel" style="border:1px solid rgba(0,255,136,0.45)">
+              <div class="carousel-container" id="outreach-carousel" style="transform: translateX(0%);">
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/agenda1_fcn-800.webp" srcset="./graphics/web/agenda1_fcn-800.webp 800w, ./graphics/web/agenda1_fcn-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="566" alt="Fully Charged Nepal brochure: vision, partnerships and contact" onclick="openModal('./graphics/web/agenda1_fcn-1600.webp', 'Fully Charged Nepal brochure: Closing the Loop on Electric Mobility')">
+                  <figcaption class="slide-cap">Fully Charged Nepal brochure: "Closing the Loop on Electric Mobility".</figcaption>
+                </figure>
+                <figure class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/outreach_iit_madras-800.webp" width="669" height="388" alt="Visit to IIT Madras" onclick="openModal('./graphics/web/outreach_iit_madras-1600.webp', 'Visit to IIT Madras')">
+                  <figcaption class="slide-cap">Visit to IIT Madras.</figcaption>
+                </figure>
+                <figure class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/outreach_rufest-800.webp" width="669" height="388" alt="RU FEST 2026 launch event" onclick="openModal('./graphics/web/outreach_rufest-1600.webp', 'RU FEST 2026')">
+                  <figcaption class="slide-cap">RU FEST 2026.</figcaption>
+                </figure>
+              </div>
+              <button onclick="slideCarousel('outreach-carousel', -1)" class="carousel-btn prev" aria-label="Previous slide">‹</button>
+              <button onclick="slideCarousel('outreach-carousel', 1)" class="carousel-btn next" aria-label="Next slide">›</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-sm text-gray-300 text-center mb-4">I am always open to working with professors, research labs and companies in this area.</p>
+        <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request%3A%20Battery%20Innovation%20Lab%20research"
+           class="block bg-[var(--primary-blue)] text-black px-4 py-3 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
+          Request Research Details
+        </a>
+      </div><!-- /research 02 -->
+ 
+
+      <!-- ===== RESEARCH 03 : UNIFIED ANFIS-BASED AVR–LFC CONTROL ===== -->
+      <div class="research-block" id="anfis-research">
+        <div class="research-header">
+          <span class="research-index orbitron">03</span>
+          <div class="research-heading">
+            <h3 class="research-title orbitron">Unified ANFIS-Based AVR–LFC Control</h3>
+            <p class="research-sub">With B. R. Tiwari. Presented at the EGEN Conference 2024, IOE, Tribhuvan University. One adaptive neuro-fuzzy controller in place of PID for a voltage and frequency model that are coupled together.</p>
+          </div>
+          <span class="research-status orbitron">PUBLISHED</span>
+        </div>
+
+        <!-- Row 1: the idea, and the key result -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+          <div class="project-card">
+            <div class="hud-corner tl"></div>
+            <div class="hud-corner tr"></div>
+            <div class="hud-corner bl"></div>
+            <div class="hud-corner br"></div>
+            <h3 class="orbitron text-xl font-bold mb-3" style="color:var(--accent-cyan)">THE IDEA</h3>
+            <p class="text-sm mb-4">A generator's voltage loop (AVR) and frequency loop (LFC) are usually tuned on their own, but they pull on each other: a frequency dip moves the terminal voltage, and a voltage disturbance shows up in the frequency. In a low-inertia system that coupling matters more. I modelled both loops together in MATLAB/Simulink and asked whether one ANFIS controller can do the job a hand-tuned PID does, and adapt when inertia and damping change.</p>
+            <div class="chip-row mb-4">
+              <span class="chip">Voltage loop: ANFIS, compared with PID</span>
+              <span class="chip">Frequency loop: droop + integral control</span>
+              <span class="chip">MATLAB / Simulink</span>
+            </div>
+            <figure class="fig-wide">
+              <img loading="lazy" decoding="async" src="./graphics/web/avr3-800.webp" srcset="./graphics/web/avr3-800.webp 800w, ./graphics/web/avr3-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="380" alt="Simulink model of the coupled AVR and LFC loops with the ANFIS controller driving the exciter" onclick="openModal('./graphics/web/avr3-1600.webp', 'Unified AVR–LFC model in Simulink with the ANFIS controller')">
+              <figcaption>The unified model. The ANFIS block (bottom left) drives the amplifier and exciter; the governor loop keeps droop and integral control; coupling gains link the two loops.</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-card hologram">
+            <h3 class="orbitron text-xl font-bold mb-3" style="color:var(--success-green)">KEY RESULT</h3>
+            <figure class="fig-wide mb-5">
+              <img loading="lazy" decoding="async" src="./graphics/web/anfis_pid_vs_anfis_freq-800.webp" srcset="./graphics/web/anfis_pid_vs_anfis_freq-800.webp 800w, ./graphics/web/anfis_pid_vs_anfis_freq-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="333" alt="Frequency after a load step with the PID and the ANFIS controller" onclick="openModal('./graphics/web/anfis_pid_vs_anfis_freq-1600.webp', 'Frequency after a load step: PID and ANFIS controllers')">
+              <figcaption>Frequency after the same load step with each controller. Both return to 50 Hz within about 4 s; the deepest dip is about 48.8 Hz and the shallower one about 49.0 Hz.</figcaption>
+            </figure>
+            <div class="space-y-3">
+              <div class="p-3 rounded" style="background:rgba(0,128,0,0.2)">
+                <div class="text-sm font-bold">Faster and smoother</div>
+                <div class="text-xs">ANFIS settled faster, with lower overshoot and smoother damping, which matters most in low-inertia systems.</div>
+              </div>
+              <div class="p-3 rounded" style="background:rgba(0,0,128,0.25)">
+                <div class="text-sm font-bold">No retuning</div>
+                <div class="text-xs">It stayed stable as inertia and damping changed, where the PID needed manual retuning.</div>
+              </div>
+              <div class="p-3 rounded" style="background:rgba(128,0,0,0.2)">
+                <div class="text-sm font-bold">One controller for both loops</div>
+                <div class="text-xs">With P and I feedback carrying the speed change into the LFC loop, a single ANFIS controller regulated voltage and frequency together. The coupling is small, but it is real, and modelling it is what this work adds.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: how, and inside the simulation -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-6">
+          <div class="project-card hologram">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">HOW</h3>
+            <ol class="step-list mb-5">
+              <li>Built the coupled model: swing equation, governor and turbine, exciter and AVR, with the coupling constants between them.</li>
+              <li>Tuned a PID baseline for the voltage loop with MATLAB's PID Tuner.</li>
+              <li>Trained an ANFIS controller (two inputs, 3 × 3 rules, hybrid learning) on error and change-of-error data.</li>
+              <li>Applied the same load steps to both and compared settling time, overshoot and the size of the frequency dip.</li>
+            </ol>
+            <figure class="fig-wide">
+              <img loading="lazy" decoding="async" src="./graphics/web/anfis_pid_tuner_step-800.webp" width="700" height="435" alt="PID Tuner step plot of the tuned response" onclick="openModal('./graphics/web/anfis_pid_tuner_step-1600.webp', 'PID Tuner: reference-tracking step response')">
+              <figcaption>PID Tuner step plot used to set the baseline gains (step 2).</figcaption>
+            </figure>
+          </div>
+
+          <div class="lg:col-span-2 project-card">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">INSIDE THE SIMULATION</h3>
+            <div class="relative overflow-hidden rounded-lg cap-carousel" style="border:1px solid var(--accent-cyan)">
+              <div class="carousel-container" id="anfis-carousel" style="transform: translateX(0%);">
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/avr1-800.webp" width="710" height="781" alt="ANFIS editor, model structure and rule layout of the controller" onclick="openModal('./graphics/web/avr1-1600.webp', 'ANFIS training, structure and rule layout')">
+                  <figcaption class="slide-cap">ANFIS training, network structure and the rule layout inside the controller (step 3).</figcaption>
+                </figure>
+                <figure class="carousel-item chart">
+                  <img loading="lazy" decoding="async" src="./graphics/web/anfis_pid_model-800.webp" srcset="./graphics/web/anfis_pid_model-800.webp 800w, ./graphics/web/anfis_pid_model-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="347" alt="Simulink model of the PID baseline for the coupled AVR and LFC loops" onclick="openModal('./graphics/web/anfis_pid_model-1600.webp', 'PID baseline: the same coupled model with a PID block in the voltage loop')">
+                  <figcaption class="slide-cap">PID baseline: the same coupled model, with a PID block in the voltage loop.</figcaption>
+                </figure>
+                <figure class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/anfis_freq_scope-800.webp" width="497" height="358" alt="Simulink scope of frequency recovering to 50 Hz after a load step" onclick="openModal('./graphics/web/anfis_freq_scope-1600.webp', 'Frequency recovery after a load step (Simulink scope)')">
+                  <figcaption class="slide-cap">Frequency recovering to 50 Hz after a load step (Simulink scope).</figcaption>
+                </figure>
+                <figure class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/anfis_voltage_scope-800.webp" width="700" height="496" alt="Simulink scope of terminal voltage building up and settling" onclick="openModal('./graphics/web/anfis_voltage_scope-1600.webp', 'Terminal voltage build-up (Simulink scope)')">
+                  <figcaption class="slide-cap">Terminal voltage building up and settling (Simulink scope).</figcaption>
+                </figure>
+              </div>
+              <button onclick="slideCarousel('anfis-carousel', -1)" class="carousel-btn prev" aria-label="Previous slide">‹</button>
+              <button onclick="slideCarousel('anfis-carousel', 1)" class="carousel-btn next" aria-label="Next slide">›</button>
+            </div>
+          </div>
+        </div>
+
+        <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request%3A%20ANFIS%20AVR-LFC%20paper"
+           class="block bg-[var(--primary-blue)] text-black px-4 py-3 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
+          Request the Full Paper
+        </a>
+      </div><!-- /research 03 -->
+
+      <!-- ===== RESEARCH 04 : VSM CONTROL OF AN ISLANDED GRID-FORMING INVERTER (IOEGC 19 paper) ===== -->
+      <div class="research-block" id="vsm-research">
+        <div class="research-header">
+          <span class="research-index orbitron">04</span>
+          <div class="research-heading">
+            <h3 class="research-title orbitron">Virtual Synchronous Machine Control of an Islanded Grid-Forming Inverter</h3>
+            <p class="research-sub">Undergraduate thesis paper, published in the Proceedings of the 19th IOE Graduate Conference (IOEGC 19), 2026. D. Poudel, B. Sapkota, S. Gautam, K. Upadhyay and S. Dhami.</p>
+          </div>
+          <span class="research-status orbitron">PUBLISHED · IOEGC 19</span>
+        </div>
+
+        <!-- Row 1: the question + topology -->
+        <div class="mb-8">
+          <div class="project-card hologram">
+            <div class="hud-corner tl"></div>
+            <div class="hud-corner tr"></div>
+            <div class="hud-corner bl"></div>
+            <div class="hud-corner br"></div>
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">THE QUESTION</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div>
+            <p class="text-sm mb-3">Inverters store no rotating energy, so as they replace synchronous generators the same power imbalance moves the grid frequency faster. A grid-forming inverter sets the voltage and frequency itself, and a virtual synchronous machine (VSM) does it by solving a generator's swing equation inside its control.</p>
+            <p class="text-sm mb-4">This paper asks which part of such a controller shapes each response when the inverter is the <strong>only source of an island</strong>. A dq-frame VSM with cascaded voltage and current loops was modelled in MATLAB/Simulink and tested under a 50% load step and a one-cycle single line-to-ground fault.</p>
+            </div>
+            <figure class="fig-wide">
+              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig1_topology-800.webp" srcset="./graphics/web/vsm_fig1_topology-800.webp 800w, ./graphics/web/vsm_fig1_topology-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="251" alt="System topology and structure of the VSM controller" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig1_topology-1600.webp', 'Fig. 1: System topology and structure of the VSM controller')">
+              <figcaption>Fig. 1: System topology and controller structure. The angle θ from the virtual inertia block drives both dq transformations, so no PLL is needed.</figcaption>
+            </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: how, case 1, case 2 -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+          <div class="project-card hologram">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">HOW: THE SIMULINK MODEL</h3>
+            <figure class="fig-wide mb-4">
+              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig3_simulink-800.webp" srcset="./graphics/web/vsm_fig3_simulink-800.webp 800w, ./graphics/web/vsm_fig3_simulink-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="437" alt="Simulink model of the VSM controller" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig3_simulink-1600.webp', 'Fig. 3: Simulink model of the VSM controller')">
+              <figcaption>Fig. 3: The four control blocks in Simulink.</figcaption>
+            </figure>
+            <ol class="step-list">
+              <li><strong>abc to dq.</strong> Measured voltages and currents are transformed with the angle θ from the virtual rotor.</li>
+              <li><strong>Voltage and current loops.</strong> Two cascaded PI loops per axis, then back to abc and SPWM.</li>
+              <li><strong>Power control.</strong> P and Q through a 1 ms low-pass filter and near-isochronous droop.</li>
+              <li><strong>Virtual inertia.</strong> The swing equation gives the frequency f and integrates it to θ.</li>
+            </ol>
+            <figure class="fig-wide mt-4">
+              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig4_cases-800.webp" srcset="./graphics/web/vsm_fig4_cases-800.webp 800w, ./graphics/web/vsm_fig4_cases-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="799" alt="Study-case arrangements for load switching and the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig4_cases-1600.webp', 'Fig. 4: Study cases, load switching (top) and SLG fault (bottom)')">
+              <figcaption>Fig. 4: Load switching (Case 1) and SLG fault (Case 2).</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-card">
+            <div class="hud-corner tl"></div>
+            <div class="hud-corner tr"></div>
+            <div class="hud-corner bl"></div>
+            <div class="hud-corner br"></div>
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">CASE 1: 50% LOAD STEP</h3>
+            <figure class="fig-wide mb-4">
+              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig7_freq_loadstep-800.webp" srcset="./graphics/web/vsm_fig7_freq_loadstep-800.webp 800w, ./graphics/web/vsm_fig7_freq_loadstep-1600.webp 1305w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="364" alt="Frequency response during the load change" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig7_freq_loadstep-1600.webp', 'Fig. 7: Frequency response during the load change')">
+              <figcaption>Fig. 7: Frequency during the load step (time in s).</figcaption>
+            </figure>
+            <div class="stat-row">
+              <div class="stat"><b>49.865 Hz</b><span>lowest point, 30 ms after the step</span></div>
+              <div class="stat"><b>≈0.2 s</b><span>back within ±5 mHz of 50 Hz</span></div>
+              <div class="stat"><b>6.31%</b><span>dip in the d-axis voltage</span></div>
+            </div>
+            <p class="text-sm mt-4">The frequency dips, overshoots once to about 50.05 Hz and settles. With one source the load fixes the inverter's power, so this path is set by the swing-equation gains and the inner-loop transient, not by stored energy.</p>
+            <p class="text-sm mt-3">RoCoF depends on the window: about <strong>4.5 Hz/s over 30 ms</strong> but under <strong>0.3 Hz/s over 500 ms</strong>. A RoCoF figure only means something with its window.</p>
+            <figure class="fig-wide mt-4">
+              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig5_waveforms-800.webp" srcset="./graphics/web/vsm_fig5_waveforms-800.webp 800w, ./graphics/web/vsm_fig5_waveforms-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="368" alt="Inverter output phase voltages and currents" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig5_waveforms-1600.webp', 'Fig. 5: Inverter output phase voltages and currents, 0 to 0.2 s')">
+              <figcaption>Fig. 5: Balanced, sinusoidal output within the first cycle after start-up.</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-card">
+            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">CASE 2: LINE-TO-GROUND FAULT</h3>
+            <div class="relative overflow-hidden rounded-lg fig-carousel" style="border:1px solid var(--accent-cyan)">
+              <div class="carousel-container" id="vsm-fault-carousel" style="transform: translateX(0%);">
+                <div class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig8_power_fault-800.webp" srcset="./graphics/web/vsm_fig8_power_fault-800.webp 800w, ./graphics/web/vsm_fig8_power_fault-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="381" alt="Active power during the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig8_power_fault-1600.webp', 'Fig. 8: Active power during the SLG fault from 0.10 to 0.12 s (time in ms)')">
+                </div>
+                <div class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig9_vd_fault-800.webp" srcset="./graphics/web/vsm_fig9_vd_fault-800.webp 800w, ./graphics/web/vsm_fig9_vd_fault-1600.webp 1257w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="396" alt="Controller signals during the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig9_vd_fault-1600.webp', 'Fig. 9: Vd, Vd,ref and error during the SLG fault (V; time in s)')">
+                </div>
+                <div class="carousel-item">
+                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig10_freq_fault-800.webp" srcset="./graphics/web/vsm_fig10_freq_fault-800.webp 800w, ./graphics/web/vsm_fig10_freq_fault-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="388" alt="Frequency in the fault case" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig10_freq_fault-1600.webp', 'Fig. 10: Frequency in the Case 2 run (time in s)')">
+                </div>
+              </div>
+              <button onclick="slideCarousel('vsm-fault-carousel', -1)" class="carousel-btn prev" aria-label="Previous figure">‹</button>
+              <button onclick="slideCarousel('vsm-fault-carousel', 1)" class="carousel-btn next" aria-label="Next figure">›</button>
+            </div>
+            <p class="text-xs text-center mt-2 text-gray-300">Figs. 8 to 10: active power, d-axis voltage and frequency during the fault.</p>
+            <div class="stat-row mt-4">
+              <div class="stat"><b>2.2×</b><span>peak power vs. pre-fault (8.7 to 26.75 kW at 100 Hz)</span></div>
+              <div class="stat"><b>195–480 V</b><span>d-axis voltage swing during the fault</span></div>
+              <div class="stat"><b>35 / 40 ms</b><span>voltage, then power, settle after clearing</span></div>
+            </div>
+            <p class="text-sm mt-4">The negative sequence shows up in the dq frame as a 100 Hz ripple that PI loops cannot reject, so power and voltage oscillate until the fault clears. Recovery then follows the control cascade: voltage first, power next, frequency last (by about 0.3 s).</p>
+          </div>
+        </div>
+
+        <!-- Row 3: what it means -->
+        <div class="mb-8">
+          <div class="project-card hologram">
+            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--success-green)">WHAT IT MEANS</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-3 rounded" style="background:rgba(0,128,0,0.2)">
+                <div class="text-sm font-bold">In an island, virtual inertia is a tuning knob</div>
+                <div class="text-xs">With one source, the swing equation behaves like a first-order lag with time constant J/(K<sub>ω</sub> + K<sub>d</sub>), the same form as droop control with a power filter. Choose those gains for the speed of the frequency response. Measuring real inertial support needs a second source in the model.</div>
+              </div>
+              <div class="p-3 rounded" style="background:rgba(0,0,128,0.2)">
+                <div class="text-sm font-bold">Fault ride-through lives in the inner loops</div>
+                <div class="text-xs">The fast electrical transient, which decides whether the inverter survives, is set by the voltage and current loops. Negative-sequence control and current limiting should be designed before the swing-equation gains are tuned.</div>
+              </div>
+              <div class="p-3 rounded" style="background:rgba(128,0,0,0.2)">
+                <div class="text-sm font-bold">Link to battery research</div>
+                <div class="text-xs">In a battery-backed grid-forming inverter, every burst of virtual inertia is a current pulse on the battery. That is where this work meets the second-life battery research above.</div>
+              </div>
+              <div class="p-3 rounded" style="background:rgba(64,0,64,0.25)">
+                <div class="text-sm font-bold">Next steps</div>
+                <div class="text-xs">Add negative-sequence control and a current limiter, test more fault types and durations after start-up has settled, map the effect of the swing-equation gains, add a second source, and run hardware-in-the-loop tests.</div>
+              </div>
+            </div>
+            <a href="./assets/papers/Poudel_IOEGC19_VSM_grid-forming_inverter.pdf" target="_blank" rel="noopener"
+               class="block mt-6 bg-[var(--primary-blue)] text-black px-4 py-3 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
+              Read the Full Paper (PDF)
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /research 04 -->
+
+      <!-- ===== RESEARCH 05 : AI-INTEGRATED HOME AUTOMATION SYSTEM ===== -->
+      <div class="research-block">
+        <div class="research-header">
+          <span class="research-index orbitron">05</span>
+          <div class="research-heading">
+            <h3 class="research-title orbitron">AI-Integrated Home Automation System</h3>
+            <p class="research-sub">ESP32 hardware with an MQTT telemetry loop and a server-side learning model — two national hackathon wins.</p>
+          </div>
+          <span class="research-status orbitron">PROJECT · COMPLETED</span>
+        </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+        <!-- LEFT: BIG FLOWCHART + TEXT (2-column span) -->
+        <div class="lg:col-span-2 project-card hologram rounded-xl overflow-hidden shadow-lg" style="border-color:var(--accent-cyan)">
+          <h3 class="orbitron text-xl font-bold p-4" style="color:var(--warning-amber)">
+            COMPLETE WORKING STRUCTURE (AI-INTEGRATED HOME AUTOMATION SYSTEM)
+          </h3>
+
+          <div class="mb-4 px-4 relative group">
+            <img loading="lazy" decoding="async"
+              src="./graphics/web/project_ai_automation-800.webp" srcset="./graphics/web/project_ai_automation-800.webp 800w, ./graphics/web/project_ai_automation-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="369"
+              alt="AI Home Automation Flowchart"
+              class="w-full h-96 object-contain rounded-lg cursor-pointer shadow-xl"
+              style="border:2px solid var(--accent-cyan)"
+              onclick="openModal('./graphics/web/project_ai_automation-1600.webp', 'AI Home Automation Flowchart')">
+
+            <a href="https://github.com/elexwizz447/dipesh_officialwebsite/blob/main/graphics/project_ai_automation.png" target="_blank" rel="noopener"
+               class="absolute top-6 right-6 bg-white/20 backdrop-blur-md hover:bg-white/40 text-white px-5 py-3 rounded-xl text-sm font-bold hover-reveal opacity-0 group-hover:opacity-100 focus:opacity-100 transition-all duration-300 flex items-center gap-2 shadow-xl">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.67 3.64L12 8.55l3.33-4.91L22 13.64l-9.67 6.45L2.67 13.64 8.67 3.64z"/></svg>
+              View Flowchart
+            </a>
+          </div>
+
+          <div class="px-6 pb-6 text-sm space-y-3 text-gray-300">
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Built a working AI-enabled home automation system using an ESP32, relay module, and sensors — capable of remote control and AI-driven local automation.</p>
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> ESP32 performs lightweight inference with coefficients pushed OTA; heavy preprocessing and retraining occur on a server to improve accuracy over time.</p>
+            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> CADIO/cloud used for user setup and voice integration (Google Home / Alexa). Manual physical override always has local priority and is logged for retraining.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 pb-6">
+            <div class="p-5 rounded-lg" style="background:rgba(0,255,136,0.1);border:1px solid var(--success-green)">
+              <h4 class="text-sm font-bold mb-3" style="color:var(--success-green)">HARDWARE PROTOTYPE AND DATA COLLECTION</h4>
+              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
+                <img loading="lazy" decoding="async" src="./graphics/web/Picture3-800.webp" srcset="./graphics/web/Picture3-800.webp 800w, ./graphics/web/Picture3-1600.webp 1200w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="600" alt="ESP32 + Relay Module" class="w-full h-full object-contain cursor-pointer" onclick="openModal('./graphics/web/Picture3-1600.webp', 'ESP32 + Relay Module')">
+              </div>
+              <p class="text-xs text-center text-gray-300 mb-3">Market ready Device — Internal Components/Electronics</p>
+              <div class="text-xs space-y-2 text-gray-300">
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> ESP32 reads sensors (occupancy, temperature, light) and publishes telemetry via MQTT to the AI server.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Initial dataset captured via Arduino + PLX-DAQ and used for logistic regression training and validation.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Manual override events are recorded to refine user-preference models during retraining.</p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-lg" style="background:rgba(64,0,64,0.15);border:1px solid #9333ea">
+              <h4 class="text-sm font-bold mb-3" style="color:#c084fc">REAL-TIME CONTROL LOOP &amp; AI (Data → Decision → Actuation)</h4>
+              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
+                <img loading="lazy" decoding="async" src="./graphics/web/power2-800.webp" srcset="./graphics/web/power2-800.webp 800w, ./graphics/web/power2-1600.webp 1299w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="605" alt="Hackathon Win" class="w-full h-full object-contain cursor-pointer" onclick="openModal('./graphics/web/power2-1600.webp', 'National Hackathon Win')">
+              </div>
+              <p class="text-xs text-center text-gray-300 mb-3">National Hackathon Win on Project</p>
+              <div class="text-xs space-y-2 text-gray-300">
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> ESP32 publishes telemetry to telemetry/{device_id}; the AI server ingests, preprocesses, and runs logistic regression to compute probability p.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Decision logic applies hysteresis and checks manual overrides; final commands published to cmd/{device_id}.</p>
+                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Final ON/OFF decision is published back to the ESP32 and relay, then end-device actuation is achieved.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="grid grid-cols-1 gap-6 auto-rows-min">
+          <div class="project-card hologram rounded-xl p-5" style="border-color:var(--accent-cyan)">
+            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--warning-amber)">
+              PHASES OF DEVELOPMENT
+            </h3>
+            <p class="text-sm leading-relaxed text-gray-300">
+              For demonstration and evaluation, we used a hybrid control architecture. The CADIO cloud / Google Home–based direct-control pipeline
+              <code>(User App / CADIO Cloud → MQTT Command → ESP32 → Safety / Override Check → Relay → Output)</code>
+              was tested successfully on real hardware and provided reliable manual and voice-driven operation.
+              The next phase introduced the AI-driven autonomous loop
+              <code>(Sensors → ESP32 → MQTT Telemetry → AI Server → Logistic Regression → Decision Logic → MQTT Command → ESP32 → Relay → Output)</code>
+              which added a full automation layer on top of the traditional control system.
+            </p>
+          </div>
+
+          <div class="project-card rounded-xl overflow-hidden shadow-lg flex flex-col" style="border-color:var(--accent-cyan)">
+            <h3 class="orbitron text-lg font-bold p-3" style="color:var(--success-green)">
+              Control Architecture
+            </h3>
+            <div class="flex-1 p-3 flex items-center justify-center relative group" style="min-height:400px;background:rgba(255,255,255,0.05)">
+              <img loading="lazy" decoding="async" src="./graphics/web/Picture4-800.webp" srcset="./graphics/web/Picture4-800.webp 800w, ./graphics/web/Picture4-1600.webp 820w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="1099" alt="System Diagram and Messages" class="max-w-full object-contain cursor-pointer m-auto" style="max-height:380px" onclick="openModal('./graphics/web/Picture4-1600.webp', 'System Diagram and Messages')">
+            </div>
+            <div class="px-4 pb-4 text-xs space-y-2 text-gray-300">
+              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Sample telemetry: <code>{"device":"room1_esp32","ts":"2025-11-21T12:00:00Z","occupancy":1,"temp":24.6}</code></p>
+              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Command format: <code>{"cmd":"SET","device":"room1_esp32","action":"ON","confidence":0.87}</code></p>
+              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Limitation: although the AI layer enabled free automation, some AI actions still conflicted with manual overrides, even with a safety layer prioritizing user commands. This can be improved by adopting stronger preference-learning and context-aware models.</p>
+            </div>
+          </div>
+
+          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request AI Home Automation Report"
+             class="block bg-[var(--primary-blue)] text-black px-4 py-2 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
+            Request Full Project Report
+          </a>
+        </div>
+      </div>
+      </div><!-- /research 05 -->
+
     </div>
   </section>
 
-  <style>
-    /* ===== Section heading ===== */
-    .section-title-edu {
-      font-size: 2.3rem;
-      color: #dff6ff;
-      text-align: center;
-      margin-bottom: 8px;
-      letter-spacing: 0.16em;
-      text-shadow: 0 0 22px rgba(0, 212, 255, 0.45);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-    }
-
-    .status-indicator-edu {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      display: inline-block;
-      background: #00ff88;
-      box-shadow: 0 0 14px rgba(0, 255, 136, 0.85);
-      animation: pulse-edu 2s infinite;
-    }
-    .status-active-edu { background: #00ff88; }
-
-    @keyframes pulse-edu { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
-
-    /* ===== Outer frame ===== */
-    .education-container-box {
-      position: relative;
-      border: 1px solid rgba(0, 212, 255, 0.45);
-      border-radius: 14px;
-      padding: 38px 34px 34px;
-      background: linear-gradient(180deg, rgba(4, 16, 26, 0.88), rgba(2, 8, 14, 0.92));
-      box-shadow: 0 0 44px rgba(0, 212, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.04);
-      backdrop-filter: blur(6px);
-      margin-top: 34px;
-    }
-
-    /* ===== Group labels ===== */
-    .edu-group-head {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      margin: 0 0 22px;
-    }
-    .edu-group-head-fund { margin-top: 40px; }
-
-    .edu-group-rule {
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.45), transparent);
-    }
-
-    .edu-group-title {
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.34em;
-      color: #6fd6f5;
-      white-space: nowrap;
-    }
-
-    .edu-group-head-fund .edu-group-rule {
-      background: linear-gradient(90deg, transparent, rgba(196, 154, 78, 0.45), transparent);
-    }
-    .edu-group-head-fund .edu-group-title { color: #c9a227; }
-
-    /* ===== Cards ===== */
-    .edu-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .edu-card {
-      display: flex;
-      gap: 20px;
-      align-items: flex-start;
-      padding: 22px;
-      border: 1px solid rgba(0, 212, 255, 0.22);
-      border-left: 3px solid #00a8cc;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.025);
-      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
-    }
-
-    @media (pointer: fine) {
-      .edu-card:hover {
-        transform: translateY(-4px);
-        border-color: rgba(0, 212, 255, 0.5);
-        background: rgba(0, 212, 255, 0.045);
-        box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
-      }
-      .edu-card-fund:hover {
-        border-color: rgba(201, 162, 39, 0.55);
-        background: rgba(201, 162, 39, 0.05);
-      }
-    }
-
-    .edu-card-fund { border-left-color: #c9a227; }
-
-    /* ===== Logo ===== */
-    .edu-logo-box {
-      width: 76px;
-      height: 76px;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.94);
-      overflow: hidden;
-    }
-    .edu-logo { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
-    .edu-logo-box .img-placeholder { min-height: 0; height: 100% !important; width: 100%; border: none; font-size: 0.4rem; padding: 2px; }
-
-    /* ===== Text ===== */
-    .edu-body { flex: 1; min-width: 0; }
-
-    .edu-meta {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 9px;
-    }
-
-    .edu-tag {
-      font-size: 0.6rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #7fdcf5;
-      border: 1px solid rgba(0, 212, 255, 0.4);
-      border-radius: 3px;
-      padding: 3px 8px;
-      line-height: 1;
-    }
-    .edu-card-fund .edu-tag { color: #d9b757; border-color: rgba(201, 162, 39, 0.45); }
-
-    .edu-period {
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #7b909e;
-    }
-
-    .edu-title {
-      font-size: 1.22rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-      letter-spacing: 0.015em;
-      margin: 0 0 5px;
-    }
-
-    .edu-institution {
-      font-size: 0.9rem;
-      color: #9fb6c6;
-      line-height: 1.4;
-      margin: 0;
-      font-weight: 500;
-    }
-
-    .edu-divider {
-      height: 1px;
-      width: 44px;
-      background: rgba(255, 255, 255, 0.16);
-      margin: 14px 0 12px;
-    }
-
-    .edu-award {
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: #7fdcf5;
-      letter-spacing: 0.04em;
-      margin: 0 0 5px;
-    }
-    .edu-award::before { content: '◆ '; font-size: 0.66rem; opacity: 0.75; }
-
-    .edu-amount {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #d9b757;
-      letter-spacing: 0.06em;
-      margin: 0 0 5px;
-    }
-
-    .edu-note {
-      font-size: 0.82rem;
-      color: #8397a5;
-      line-height: 1.5;
-      margin: 0;
-    }
-
-    /* ===== Responsive ===== */
-    @media (max-width: 1024px) {
-      .edu-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 768px) {
-      .section-title-edu { font-size: 1.5rem; letter-spacing: 0.1em; }
-      .education-container-box { padding: 22px 16px; margin-top: 22px; }
-      .edu-group-title { font-size: 0.68rem; letter-spacing: 0.22em; white-space: normal; text-align: center; }
-      .edu-group-head-fund { margin-top: 30px; }
-      .edu-card { padding: 16px; gap: 14px; }
-      .edu-logo-box { width: 58px; height: 58px; padding: 6px; }
-      .edu-title { font-size: 1.02rem; }
-      .edu-institution { font-size: 0.84rem; }
-      .edu-amount { font-size: 0.95rem; }
-    }
-  </style>
   <!-- ====================== EXPERIENCE : TANAHU HYDROPOWER ====================== -->
   <section id="internship" class="section aerospace-bg">
     <div class="max-w-7xl mx-auto" style="width:100%">
@@ -1707,7 +2080,7 @@
           <!-- RIGHT: 16:9 IMAGE SPACE -->
           <div class="flex-1 w-full" style="min-width:0">
             <div class="rounded-lg overflow-hidden cursor-pointer" style="border:1px solid var(--accent-cyan);height:240px" onclick="openModal('./graphics/web/thp3.1-1600.webp', 'Tanahu Hydropower Project Site')">
-              <img loading="lazy" decoding="async" src="./graphics/web/thp3.1-800.webp" srcset="./graphics/web/thp3.1-800.webp 697w, ./graphics/web/thp3.1-1600.webp 697w" sizes="(max-width: 768px) 92vw, 50vw" width="697" height="392" alt="Tanahu Hydropower Project Site" class="w-full h-full object-cover">
+              <img loading="lazy" decoding="async" src="./graphics/web/thp3.1-800.webp" width="697" height="392" alt="Tanahu Hydropower Project Site" class="w-full h-full object-cover">
             </div>
             <p class="text-xs text-center mt-1">Tanahu Hydropower Project Site</p>
           </div>
@@ -1951,7 +2324,7 @@
           </ul>
           <div class="internship-img-row">
             <div class="internship-img-wrapper">
-              <img loading="lazy" decoding="async" src="./graphics/web/manipal18-800.webp" srcset="./graphics/web/manipal18-800.webp 707w, ./graphics/web/manipal18-1600.webp 707w" sizes="(max-width: 640px) 92vw, 420px" width="707" height="531" alt="Oncology wiring design" class="fit-contain rounded cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/manipal18-1600.webp', 'Oncology wiring design')">
+              <img loading="lazy" decoding="async" src="./graphics/web/manipal18-800.webp" width="707" height="531" alt="Oncology wiring design" class="fit-contain rounded cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/manipal18-1600.webp', 'Oncology wiring design')">
               <p class="text-xs text-center">Oncology wiring design</p>
             </div>
             <div class="internship-img-wrapper">
@@ -2273,788 +2646,326 @@
     </div>
   </section>
 
-  <!-- ====================== RESEARCH / PUBLICATIONS ====================== -->
-  <section id="aerospace" class="section aerospace-bg">
+  <!-- ====================== EDUCATION / SCHOLARSHIPS / FUNDING ====================== -->
+  <section id="education" class="section">
     <div class="max-w-7xl mx-auto" style="width:100%">
-      <h2 class="orbitron text-4xl font-bold text-center mb-12">
-        <span class="status-indicator status-active"></span>RESEARCH &amp; PUBLICATIONS
+      <h2 class="orbitron section-title-edu">
+        <span class="status-indicator-edu status-active-edu"></span>
+        EDUCATION &amp; FUNDING
       </h2>
 
-      <!-- ===== PUBLICATIONS ===== -->
-      <div class="pub-card" id="publications">
-        <h3 class="orbitron pub-heading">PUBLICATIONS</h3>
-        <ol class="pub-list">
-          <li>
-            <span class="pub-tag orbitron">C1</span>
-            <p><strong>D. Poudel</strong>, B. Sapkota, S. Gautam, K. Upadhyay and S. Dhami, “Virtual Synchronous Machine Control of an Islanded Grid-Forming Inverter Under a Load Step and a Line-to-Ground Fault,” in <em>Proceedings of the 19th IOE Graduate Conference (IOEGC 19)</em>, Institute of Engineering, Tribhuvan University, Nepal, 2026. <a href="#vsm-research" class="pub-link">Summary below</a></p>
-          </li>
-          <li>
-            <span class="pub-tag orbitron">C2</span>
-            <p><strong>D. Poudel</strong> and B. R. Tiwari, “ANFIS-Based Control of Combined AVR and LFC Systems in Low-Inertia Power Systems,” in <em>Proceedings of the EGEN Conference 2024</em>, Department of Electrical Engineering, Institute of Engineering, Tribhuvan University, Nepal, 2024. <a href="#anfis-research" class="pub-link">Summary below</a></p>
-          </li>
-        </ol>
-      </div>
+      <div class="education-container-box">
 
-
-      <!-- ===== RESEARCH 01 : AI DATA CENTER POWER SYSTEMS ===== -->
-      <div class="research-block">
-        <div class="research-header">
-          <span class="research-index orbitron">01</span>
-          <div class="research-heading">
-            <h3 class="research-title orbitron">AI Data Center Power Systems</h3>
-            <p class="research-sub">The next frontier in electrical engineering — an end-to-end model from AI inference demand to data-center power.</p>
-          </div>
-          <span class="research-status orbitron">ONGOING</span>
+        <!-- ---------- GROUP 1 : DEGREES ---------- -->
+        <div class="edu-group-head">
+          <span class="edu-group-rule"></span>
+          <h3 class="edu-group-title orbitron">ACADEMIC DEGREES</h3>
+          <span class="edu-group-rule"></span>
         </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
-        <!-- LEFT: BIG SVG + TEXT BELOW (2-column span) -->
-        <div class="lg:col-span-2 project-card hologram rounded-xl overflow-hidden shadow-lg" style="border-color:var(--accent-cyan)">
-          <h3 class="orbitron text-xl font-bold p-4" style="color:var(--warning-amber)">
-            PROPOSED RESEARCH OVERVIEW (MUST SEE)
-          </h3>
+        <div class="edu-grid">
 
-          <div class="mb-4 px-4 relative group">
-            <img loading="lazy" decoding="async"
-              src="./graphics/flowchart.svg"
-              alt="Proposed Research Overview"
-              class="w-full h-96 object-contain rounded-lg cursor-pointer shadow-xl"
-              style="border:2px solid var(--accent-cyan)"
-              onclick="openModal('./graphics/flowchart.svg', 'Proposed Research Overview')">
-
-            <a href="https://drive.google.com/drive/folders/1N7VXrFdC2EGq7-viFh-1LktTYQpCBt3P" target="_blank" rel="noopener"
-               class="absolute top-6 right-6 bg-white/20 backdrop-blur-md hover:bg-white/40 text-white px-5 py-3 rounded-xl text-sm font-bold hover-reveal opacity-0 group-hover:opacity-100 focus:opacity-100 transition-all duration-300 flex items-center gap-2 shadow-xl">
-              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.67 3.64L12 8.55l3.33-4.91L22 13.64l-9.67 6.45L2.67 13.64 8.67 3.64z"/></svg>
-              View Image on Google Drive
-            </a>
-          </div>
-
-          <div class="px-6 pb-6 text-sm space-y-3 text-gray-300">
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Developed an end-to-end workflow linking AI inference demand, compute workload, batching behavior, and data-center power.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Corrected legacy static assumptions by incorporating regional diurnal curves, task-level FLOP intensities, dynamic batching, MFU behavior, and utilization-driven facility loads.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Integrated all modeling stages into one coherent request-to-power analytical framework.</p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 pb-6">
-            <!-- WORK COMPLETED with Carousel -->
-            <div class="p-5 rounded-lg" style="background:rgba(0,255,136,0.1);border:1px solid var(--success-green)">
-              <h4 class="text-sm font-bold mb-3" style="color:var(--success-green)">GLOBAL AGGREGATE SECTION COMPLETED</h4>
-
-              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
-                <div class="carousel-container" id="work-carousel" style="transform: translateX(0%);">
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/web/fig1-800.webp" srcset="./graphics/web/fig1-800.webp 800w, ./graphics/web/fig1-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="417" alt="Fitting curve from literature" class="cursor-pointer" onclick="openModal('./graphics/web/fig1-1600.webp', 'Target vs Fitted Curve')">
-                  </div>
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/web/fig3-800.webp" srcset="./graphics/web/fig3-800.webp 800w, ./graphics/web/fig3-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="394" alt="Canonical Curve" class="cursor-pointer" onclick="openModal('./graphics/web/fig3-1600.webp', 'Mathematically Modeled Canonical Curve')">
-                  </div>
-                </div>
-                <button onclick="slideCarousel('work-carousel', -1)" class="carousel-btn prev">‹</button>
-                <button onclick="slideCarousel('work-carousel', 1)" class="carousel-btn next">›</button>
-              </div>
-
-              <p class="text-xs text-center text-gray-300 mb-3">Diurnal Canonical Curve</p>
-
-              <div class="text-xs space-y-2 text-gray-300">
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Created a 24-hour canonical inference curve using baseline + Gaussian peaks with periodic normalization.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Applied regional weights and time-zone shifts to construct the global demand profile R_global(t).</p>
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> This global aggregate inference curve will be used as input to the power compute layer yielding r(t).</p>
-              </div>
+          <div class="edu-card">
+            <div class="edu-logo-box">
+              <img loading="lazy" decoding="async" src="./graphics/web/ioelogo-320.webp" width="320" height="359" alt="Institute of Engineering" class="edu-logo">
             </div>
-
-            <!-- DETAILED EXPLANATION with Carousel -->
-            <div class="p-5 rounded-lg" style="background:rgba(128,0,128,0.1);border:1px solid #9333ea">
-              <h4 class="text-sm font-bold mb-3" style="color:#c084fc">Phase 2 (Inference ✅ → Hardware Utilization (Task brkdwn, MFU, Batching) → Dynamic Power Modeling)</h4>
-
-              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
-                <div class="carousel-container" id="explanation-carousel" style="transform: translateX(0%);">
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/web/fig5-800.webp" srcset="./graphics/web/fig5-800.webp 800w, ./graphics/web/fig5-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="395" alt="Developed Global aggregate curve" class="cursor-pointer" onclick="openModal('./graphics/web/fig5-1600.webp', 'Global aggregate curve')">
-                  </div>
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/web/fig4-800.webp" srcset="./graphics/web/fig4-800.webp 800w, ./graphics/web/fig4-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="709" alt="Regional Magnitude and Timeshift" class="cursor-pointer" onclick="openModal('./graphics/web/fig4-1600.webp', 'Regional Contribution (magnitude + time shift)')">
-                  </div>
-                </div>
-                <button onclick="slideCarousel('explanation-carousel', -1)" class="carousel-btn prev">‹</button>
-                <button onclick="slideCarousel('explanation-carousel', 1)" class="carousel-btn next">›</button>
+            <div class="edu-body">
+              <div class="edu-meta">
+                <span class="edu-tag orbitron">Degree</span>
+                <span class="edu-period orbitron">2022 – 2026 · Completed</span>
               </div>
-
-              <p class="text-xs text-center text-gray-300 mb-3">Results Upto Now (Global Aggregate)</p>
-
-              <div class="text-xs space-y-2 text-gray-300">
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Mapping regional request rates to per-task FLOPs, batch formation, and MFU-driven GPU-second requirements.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Deriving hardware utilization and associated dynamic GPU cluster power including thermal and facility overheads.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Developing a fully time-resolved compute-to-power conversion model.</p>
-              </div>
+              <h4 class="edu-title orbitron">B.E. Electrical Engineering</h4>
+              <p class="edu-institution">Institute of Engineering — Pashchimanchal Campus</p>
+              <div class="edu-divider"></div>
+              <p class="edu-award orbitron">IOE Merit Entrance Scholarship</p>
+              <p class="edu-note">Top 10% nationwide in the IOE entrance examination, held for the full four-year programme. Graduated with 74.2% (First Division), among the top five in the batch.</p>
+              <p class="edu-note"><strong>Thesis:</strong> Virtual synchronous machine control of a battery-backed grid-forming inverter. Supervisor: Asst. Prof. Sandeep Dhami.</p>
             </div>
           </div>
+
+          <div class="edu-card">
+            <div class="edu-logo-box">
+              <img loading="lazy" decoding="async" src="./graphics/web/soslogo-320.webp" width="320" height="251" alt="SOS Hermann Gmeiner" class="edu-logo">
+            </div>
+            <div class="edu-body">
+              <div class="edu-meta">
+                <span class="edu-tag orbitron">Higher Secondary</span>
+                <span class="edu-period orbitron">2019 – 2021</span>
+              </div>
+              <h4 class="edu-title orbitron">Higher Secondary (+2), Mathematics &amp; Science</h4>
+              <p class="edu-institution">SOS Hermann Gmeiner Higher Secondary School</p>
+              <div class="edu-divider"></div>
+              <p class="edu-award orbitron">Academic Excellence Scholarship</p>
+              <p class="edu-note">Awarded for sustained academic standing across the programme.</p>
+            </div>
+          </div>
+
         </div>
 
-        <!-- RIGHT COLUMN -->
-        <div class="grid grid-cols-1 gap-6 auto-rows-min">
+        <!-- ---------- GROUP 2 : FUNDING ---------- -->
+        <div class="edu-group-head edu-group-head-fund">
+          <span class="edu-group-rule"></span>
+          <h3 class="edu-group-title orbitron">RESEARCH FUNDING &amp; PRIZES</h3>
+          <span class="edu-group-rule"></span>
+        </div>
 
-          <div class="project-card hologram rounded-xl p-5" style="border-color:var(--accent-cyan)">
-            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--warning-amber)">
-              Simplified Global Aggregate Inference Modeling Assumption
-            </h3>
-            <p class="text-sm leading-relaxed text-gray-300">
-              For simplification, this model uses a global aggregate traffic curve by assuming a summed worldwide inference load routed to a single AI data center—an approximation that remains acceptable because AI data centers are few, geographically clustered, and the curve serves only as input to the downstream power-intensity layer.
-            </p>
-          </div>
+        <div class="edu-grid">
 
-          <div class="project-card rounded-xl overflow-hidden shadow-lg flex flex-col" style="border-color:var(--accent-cyan)">
-            <h3 class="orbitron text-lg font-bold p-3" style="color:var(--success-green)">
-              More Info — 1. Paper Snippet 2. Detailed Table
-            </h3>
-
-            <div class="flex-1 p-3 flex items-center justify-center relative group" style="min-height:400px;background:rgba(255,255,255,0.05)">
-              <div class="relative overflow-hidden w-full rounded" style="height:380px">
-                <div class="carousel-container" id="table-carousel" style="transform: translateX(0%);">
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/web/tablefinal2-800.webp" srcset="./graphics/web/tablefinal2-800.webp 800w, ./graphics/web/tablefinal2-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="1088" alt="Research Paper (Not Published)" class="cursor-pointer" onclick="openModal('./graphics/web/tablefinal2-1600.webp', 'Research Paper (Not Published)')">
-                  </div>
-                  <div class="carousel-item">
-                    <img loading="lazy" decoding="async" src="./graphics/tablefinal.svg" alt="Design Explanation" class="cursor-pointer" onclick="openModal('./graphics/tablefinal.svg', 'Detailed Explanation')">
-                  </div>
-                </div>
-                <button onclick="slideCarousel('table-carousel', -1)" class="carousel-btn prev">‹</button>
-                <button onclick="slideCarousel('table-carousel', 1)" class="carousel-btn next">›</button>
+          <div class="edu-card edu-card-fund">
+            <div class="edu-logo-box">
+              <img loading="lazy" decoding="async" src="./graphics/web/undp1.1-320.webp" width="320" height="156" alt="UNDP GCRU" class="edu-logo">
+            </div>
+            <div class="edu-body">
+              <div class="edu-meta">
+                <span class="edu-tag orbitron">Research Grant</span>
+                <span class="edu-period orbitron">2025</span>
               </div>
+              <h4 class="edu-title orbitron">UNDP GCRU Research Grant</h4>
+              <p class="edu-institution">Green Job Creation Through Recycling &amp; Upcycling in Pokhara</p>
+              <div class="edu-divider"></div>
+              <p class="edu-amount orbitron">NPR 2.5 Million </p>
+              <p class="edu-note">Awarded as Research Lead to establish a Battery Innovation Lab for second-life EV battery research.</p>
             </div>
-
-            <div class="px-4 pb-4 text-xs space-y-2 text-gray-300">
-              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Accurate time-varying inference-driven AI data-center power demand for planning and integration.</p>
-              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Improved hardware provisioning, grid-stability assessment, active harmonic filtering, and PQ risk modeling.</p>
-            </div>
-
-            <p class="text-xs text-center italic text-gray-300 px-3 pb-3">
-              Note: Please view the flowchart for a clear understanding.
-            </p>
           </div>
 
-          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request AI Data Center Research Report"
-             class="block bg-[var(--primary-blue)] text-black px-4 py-2 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
-            Request Research Report
-          </a>
+          <div class="edu-card edu-card-fund">
+            <div class="edu-logo-box">
+              <img loading="lazy" decoding="async" src="./graphics/web/startuplogo1.1-320.webp" width="288" height="151" alt="US–Nepal Startup Weekend" class="edu-logo">
+            </div>
+            <div class="edu-body">
+              <div class="edu-meta">
+                <span class="edu-tag orbitron">Competition Prize</span>
+                <span class="edu-period orbitron">2026</span>
+              </div>
+              <h4 class="edu-title orbitron">US–Nepal Startup Weekend Challenge</h4>
+              <p class="edu-institution">US Embassy-backed national startup competition</p>
+              <div class="edu-divider"></div>
+              <p class="edu-amount orbitron">NPR 2,00,000</p>
+              <p class="edu-note">First runner-up, 2nd of 283 startups, for the commercialization pathway of retired EV battery packs.</p>
+            </div>
+          </div>
+
         </div>
       </div>
-
-      </div><!-- /research 01 -->
-
-   <!-- ===== RESEARCH 02 : SECOND-LIFE EV BATTERIES (FULLY CHARGED NEPAL + BATTERY INNOVATION LAB) ===== -->
-      <div class="research-block research-block-green" id="battery-research">
-        <div class="research-header">
-          <span class="research-index orbitron">02</span>
-          <div class="research-heading">
-            <h3 class="research-title orbitron">Second-Life EV Batteries: Fully Charged Nepal &amp; Battery Innovation Lab</h3>
-            <p class="research-sub">Research Lead. Testing, grading and reusing Nepal's retired EV batteries at the lab we opened at IOE Pashchimanchal Campus in February 2026.</p>
-          </div>
-          <span class="research-status orbitron">ONGOING</span>
-        </div>
-
-        <!-- Row A: the problem -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-          <div class="lg:col-span-2 project-card hologram" style="border-color:var(--success-green)">
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">NEPAL WENT ELECTRIC FASTER THAN ANYONE PLANNED</h3>
-            <div class="flex flex-col md:flex-row gap-6 items-start">
-              <div class="big-stat">
-                <b class="orbitron">73%</b>
-                <span>of four-wheelers imported in FY 2024/25 were electric</span>
-                <small>16,701 EVs that year, 13,338 of them from China.</small>
-              </div>
-              <figure class="fig-wide flex-1" style="min-width:0">
-                <img loading="lazy" decoding="async" src="./graphics/web/fcn_ev_imports_chart-800.webp" srcset="./graphics/web/fcn_ev_imports_chart-800.webp 800w, ./graphics/web/fcn_ev_imports_chart-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="340" alt="EV imports by fiscal year with the projected battery retirement wave" class="cursor-pointer" onclick="openModal('./graphics/web/fcn_ev_imports_chart-1600.webp', 'EV imports by fiscal year (Department of Customs). The red curve shifts the same imports by about nine years to show when the batteries retire; illustrative, not a forecast.')">
-                <figcaption>EV imports by fiscal year. The red curve shifts the same imports by about nine years to show when those batteries retire (illustrative, not a forecast). Chart: Dipesh Poudel.</figcaption>
-              </figure>
-            </div>
-            <p class="text-xs text-gray-400 mt-3">Sources: The Kathmandu Post, 28 Jul 2025 and 11 Aug 2025.</p>
-          </div>
-
-          <div class="grid grid-cols-1 gap-6 auto-rows-min">
-            <div class="project-card" style="border-color:var(--success-green)">
-              <h3 class="orbitron text-lg font-bold mb-3" style="color:var(--success-green)">RESEARCH QUESTION</h3>
-              <p class="text-sm leading-relaxed">What happens to Nepal's EV batteries after their first life, and how do we know which cells are safe and worth reusing?</p>
-            </div>
-            <div class="project-card hologram" style="border-color:var(--success-green)">
-              <h3 class="orbitron text-lg font-bold mb-3" style="color:var(--warning-amber)">FULLY CHARGED NEPAL</h3>
-              <p class="text-sm leading-relaxed text-gray-300">A social enterprise in Pokhara working towards a functional second-life battery ecosystem in Nepal by 2032. We collect, test and repurpose mid-life EV batteries into modular, affordable energy storage, and recycle responsibly at end of life. As a founding member I lead its research wing and the student interns at the lab.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Row B: the lab and its funding -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-          <div class="lg:col-span-2 project-card" style="border-color:var(--success-green)">
-            <div class="hud-corner tl"></div>
-            <div class="hud-corner tr"></div>
-            <div class="hud-corner bl"></div>
-            <div class="hud-corner br"></div>
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">BATTERY INNOVATION LAB</h3>
-            <p class="text-sm mb-4">Department of Electrical Engineering, IOE Pashchimanchal Campus. Opened in February 2026 under an MoU with the campus, and visited by Minister Mahabir Pun.</p>
-            <div class="media-grid media-grid-3">
-              <figure class="media-tile">
-                <img loading="lazy" decoding="async" src="./graphics/web/bil_team-800.webp" srcset="./graphics/web/bil_team-800.webp 800w, ./graphics/web/bil_team-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="413" alt="The Battery Innovation Lab team with faculty at the opening" onclick="openModal('./graphics/web/bil_team-1600.webp', 'Battery Innovation Lab team and faculty, IOE Pashchimanchal Campus')">
-                <figcaption>Lab team and faculty at the opening</figcaption>
-              </figure>
-              <figure class="media-tile">
-                <img loading="lazy" decoding="async" src="./graphics/web/bil_opening-800.webp" srcset="./graphics/web/bil_opening-800.webp 800w, ./graphics/web/bil_opening-1600.webp 1107w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="413" alt="Signing the Battery Innovation Lab banner at the opening" onclick="openModal('./graphics/web/bil_opening-1600.webp', 'Opening of the Battery Innovation Lab, February 2026')">
-                <figcaption>Opening, February 2026</figcaption>
-              </figure>
-              <figure class="media-tile">
-                <img loading="lazy" decoding="async" src="./graphics/web/bil2-800.webp" srcset="./graphics/web/bil2-800.webp 800w, ./graphics/web/bil2-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="600" alt="Visitors at the Battery Innovation Lab" onclick="openModal('./graphics/web/bil2-1600.webp', 'Battery Innovation Lab')">
-                <figcaption>Inside the lab</figcaption>
-              </figure>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5">
-              <div class="fact"><span class="orbitron">PURPOSE</span>Give undergraduate students early access to battery research.</div>
-              <div class="fact"><span class="orbitron">RESOURCES</span>Paid internships, test equipment and retired EV batteries.</div>
-              <div class="fact"><span class="orbitron">ESTABLISHED</span>MoU with the campus, February 2026.</div>
-            </div>
-          </div>
-
-          <div class="project-card hologram" style="border-color:var(--success-green)">
-            <h3 class="orbitron text-lg font-bold mb-3" style="color:var(--warning-amber)">FUNDING: UNDP–KOICA GCRU</h3>
-            <p class="big-number orbitron">NPR 2.5 million</p>
-            <p class="text-xs text-gray-400 mb-3">About USD 18,000 in technical and equipment support, announced 17 October 2025.</p>
-            <p class="text-sm mb-2">Green Job Creation through Recycling and Upcycling in Pokhara, run by UNDP Nepal with KOICA support and Pokhara Metropolitan City.</p>
-            <p class="text-sm mb-2">13 entrepreneurs completed four months of incubation with Impact Hub Kathmandu, and six enterprises were chosen for advanced support. Our proposal: a research facility to test, grade and reuse retired EV batteries.</p>
-            <p class="text-xs text-gray-400 mb-2">Partners</p>
-            <div class="chip-row">
-              <span class="chip">UNDP Nepal</span><span class="chip">KOICA</span><span class="chip">Pokhara Metropolitan City</span><span class="chip">Impact Hub Kathmandu</span><span class="chip">IOE Pashchimanchal Campus</span><span class="chip">Gandaki University</span><span class="chip">Business Promotion Center</span><span class="chip">Pokhara Technical School</span><span class="chip">ElectriVa</span><span class="chip">Air Charge</span><span class="chip">Omoda | Jaecoo</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Row C: research workflow -->
-        <div class="project-card mb-8" style="border-color:var(--success-green)">
-          <h3 class="orbitron text-xl font-bold mb-2" style="color:var(--accent-cyan)">FROM RETIRED PACK TO SECOND-LIFE PACK</h3>
-          <p class="text-sm text-gray-300 mb-5">How a retired EV battery moves through the lab.</p>
-          <div class="media-grid media-grid-4">
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_thermal_diagnosis-800.webp" srcset="./graphics/web/bil_thermal_diagnosis-800.webp 666w, ./graphics/web/bil_thermal_diagnosis-1600.webp 666w" sizes="(max-width: 640px) 92vw, 420px" width="666" height="393" alt="Thermal image of a battery pack during preliminary diagnosis" onclick="openModal('./graphics/web/bil_thermal_diagnosis-1600.webp', 'Step 1: battery pack preliminary diagnosis with thermal imaging')">
-              <figcaption><b>1. Pack diagnosis.</b> Thermal imaging and pack-level checks on arrival.</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_cycler-800.webp" srcset="./graphics/web/bil_cycler-800.webp 800w, ./graphics/web/bil_cycler-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="800" alt="Battery cycler connected to a laptop for cell analysis" onclick="openModal('./graphics/web/bil_cycler-1600.webp', 'Step 2: cell analysis on a battery cycler')">
-              <figcaption><b>2. Cell analysis.</b> Capacity, resistance and self-discharge on a battery cycler.</figcaption>
-            </figure>
-            <figure class="media-tile chart">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_sorter-800.webp" srcset="./graphics/web/bil_sorter-800.webp 800w, ./graphics/web/bil_sorter-1600.webp 1040w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="345" alt="Sorter output for a typical cell, showing the logistic-regression score" onclick="openModal('./graphics/bil_sorter_animation.gif', 'Step 3: first-pass sorter. A typical cell ageing from 200 to 3,000 equivalent full cycles')">
-              <figcaption><b>3. Sorting.</b> A two-stage model decides reuse, retest or recycle. Tap to see a cell age.</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_pack_bms-800.webp" srcset="./graphics/web/bil_pack_bms-800.webp 666w, ./graphics/web/bil_pack_bms-1600.webp 666w" sizes="(max-width: 640px) 92vw, 420px" width="666" height="393" alt="Second-life battery pack with a custom BMS board" onclick="openModal('./graphics/web/bil_pack_bms-1600.webp', 'Step 4: second-life pack with custom BMS and cell balancing')">
-              <figcaption><b>4. New packs.</b> Smaller second-life packs with a custom BMS and cell balancing.</figcaption>
-            </figure>
-          </div>
-
-          <div class="flow mt-6" aria-label="First-pass sorter architecture">
-            <div class="flow-box"><span class="orbitron">SIX INTAKE CHECKS</span>SOH, DC resistance, self-discharge, arrival OCV, temperature rise under load, BMS cycle count</div>
-            <div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-box warn"><span class="orbitron">STAGE 1: SAFETY GATE</span>Fixed rule. Severe over-discharge or fast self-discharge goes straight to recycling.</div>
-            <div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-box"><span class="orbitron">STAGE 2: LOGISTIC REGRESSION</span>Scores the cells that pass</div>
-            <div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-out">
-              <span class="out reuse orbitron">REUSE</span><small>cleared for second life</small>
-              <span class="out retest orbitron">RETEST</span><small>extended HPPC and EIS</small>
-              <span class="out recycle orbitron">RECYCLE</span><small>material recovery</small>
-            </div>
-          </div>
-
-          <div class="media-grid media-grid-2 mt-6">
-            <figure class="media-tile chart">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_sorter_correlation-800.webp" srcset="./graphics/web/bil_sorter_correlation-800.webp 800w, ./graphics/web/bil_sorter_correlation-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="739" alt="Correlation matrix of SOH, resistance, heating and cycle features" onclick="openModal('./graphics/web/bil_sorter_correlation-1600.webp', 'SOH, resistance, heating and cycles move together: strong correlations mean single coefficients must be read with care')">
-              <figcaption>Training features move together, so single coefficients must be read with care.</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_pack_test-800.webp" srcset="./graphics/web/bil_pack_test-800.webp 800w, ./graphics/web/bil_pack_test-1600.webp 1280w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="602" alt="Testing a second-life battery pack with a multimeter" onclick="openModal('./graphics/web/bil_pack_test-1600.webp', 'Testing a second-life battery pack')">
-              <figcaption>Testing an assembled second-life pack.</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Row D: why LFP, and the flat voltage curve -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          <div class="project-card" style="border-color:var(--success-green)">
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">WHY WE FOCUS ON LFP</h3>
-            <ol class="reason-list">
-              <li><b>It is what Nepal imports.</b> About three quarters of China's EV battery demand was LFP in 2024, and 8 in 10 of Nepal's EVs come from China.</li>
-              <li><b>It avoids cobalt and nickel.</b> 73% of the world's mined cobalt comes from DR Congo, some of it from unsafe artisanal mines.</li>
-              <li><b>It suits stationary second life.</b> It is more thermally stable and has a longer cycle life than NMC.</li>
-            </ol>
-            <figure class="media-tile chart mt-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/lfp_vs_nmc_soh-800.webp" srcset="./graphics/web/lfp_vs_nmc_soh-800.webp 800w, ./graphics/web/lfp_vs_nmc_soh-1600.webp 1536w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="533" alt="State of health against cycles for LFP and NMC cells" onclick="openModal('./graphics/web/lfp_vs_nmc_soh-1600.webp', 'LFP keeps a higher state of health for longer than NMC, with a later knee point')">
-              <figcaption>LFP holds its state of health longer, with a later knee point than NMC.</figcaption>
-            </figure>
-            <p class="text-xs text-gray-400 mt-3">Sources: IEA Global EV Outlook 2025; The Kathmandu Post, 11 Aug 2025; USGS Mineral Commodity Summaries 2026; Preger et al., J. Electrochem. Soc., 2020.</p>
-          </div>
-
-          <div class="project-card hologram" style="border-color:var(--success-green)">
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">THE PROBLEM: A FLAT VOLTAGE CURVE</h3>
-            <figure class="media-tile chart mb-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/lfp_ocv_soc-800.webp" srcset="./graphics/web/lfp_ocv_soc-800.webp 800w, ./graphics/web/lfp_ocv_soc-1600.webp 936w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="409" alt="Open-circuit voltage against state of charge for an NMC and an LFP cell" onclick="openModal('./graphics/web/lfp_ocv_soc-1600.webp', 'OCV vs SOC for an LG MJ1 (NMC) and a CATL 280 Ah (LFP) cell. Plot: Dipesh Poudel')">
-              <figcaption>OCV against SOC for an LG MJ1 (NMC) and a CATL 280 Ah (LFP) cell. Plot: Dipesh Poudel.</figcaption>
-            </figure>
-            <p class="text-sm mb-3">Between 20% and 80% charge an LFP cell's voltage barely moves, so voltage alone says little about how much charge or life is left. That makes ageing hard to track and predict.</p>
-            <p class="text-xs text-gray-400 mb-2">Methods we use instead</p>
-            <div class="chip-row">
-              <span class="chip">Coulomb counting</span><span class="chip">Incremental capacity (ICA)</span><span class="chip">HPPC</span><span class="chip">Relaxation analysis</span><span class="chip">DC internal resistance</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Row E: doctoral research direction -->
-        <div class="project-card hologram mb-8" style="border-color:var(--success-green)">
-          <div class="hud-corner tl"></div>
-          <div class="hud-corner tr"></div>
-          <div class="hud-corner bl"></div>
-          <div class="hud-corner br"></div>
-          <h3 class="orbitron text-xl font-bold mb-2" style="color:var(--accent-cyan)">NEXT: PHYSICS-INFORMED DEGRADATION TRAJECTORY MODELLING</h3>
-          <p class="text-sm text-gray-300 mb-5">My proposed doctoral topic: predicting how retired LFP cells will age in their second life, from short tests and without a record of their first life.</p>
-          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <figure class="media-tile chart tall">
-              <img loading="lazy" decoding="async" src="./graphics/web/phd_physics_informed-800.webp" srcset="./graphics/web/phd_physics_informed-800.webp 800w, ./graphics/web/phd_physics_informed-1600.webp 848w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="1192" alt="Data-driven modelling combined with cell physics" onclick="openModal('./graphics/web/phd_physics_informed-1600.webp', 'Combining data-driven modelling with cell physics')">
-              <figcaption>Measured signals meet cell physics.</figcaption>
-            </figure>
-            <figure class="media-tile chart tall">
-              <img loading="lazy" decoding="async" src="./graphics/web/phd_transformer_model-800.webp" srcset="./graphics/web/phd_transformer_model-800.webp 800w, ./graphics/web/phd_transformer_model-1600.webp 833w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="423" alt="Transformer model over physics-informed features predicting SOH" onclick="openModal('./graphics/web/phd_transformer_model-1600.webp', 'Physics-informed features feeding a transformer encoder that predicts SOH')">
-              <figcaption>Physics-informed features into a transformer that predicts SOH.</figcaption>
-            </figure>
-            <figure class="media-tile chart tall">
-              <img loading="lazy" decoding="async" src="./graphics/web/fig12-800.webp" srcset="./graphics/web/fig12-800.webp 800w, ./graphics/web/fig12-1600.webp 1600w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="533" alt="Second-life degradation trajectories for four end uses" onclick="openModal('./graphics/web/fig12-1600.webp', 'Second-life degradation trajectory by application, on NASA PCoE cycling data with a physics-based projection')">
-              <figcaption>Trajectories for four end uses, each with its own retirement threshold.</figcaption>
-            </figure>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-5 text-xs text-gray-300">
-            <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Fast testing instead of full cycling: a few minutes of pulse, impedance and charging-curve measurements per cell replace hours of charge and discharge.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Physics constraints from the main ageing mechanisms: SEI growth, lithium plating, loss of active material and electrolyte breakdown.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Cells are routed to e-rickshaws, grid storage, telecom backup or solar street lighting, each with its own retirement threshold.</p>
-          </div>
-        </div>
-
-        <!-- Row F: outreach and training -->
-        <div class="project-card mb-6" style="border-color:var(--success-green)">
-          <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">TRAINING &amp; OUTREACH</h3>
-          <div class="media-grid media-grid-3">
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/fcn_technician_training-800.webp" srcset="./graphics/web/fcn_technician_training-800.webp 480w, ./graphics/web/fcn_technician_training-1600.webp 480w" sizes="(max-width: 640px) 92vw, 420px" width="480" height="860" alt="Technicians at a battery capacity-building workshop" onclick="openModal('./graphics/web/fcn_technician_training-1600.webp', 'Capacity-building workshop for EV technicians')">
-              <figcaption>Capacity-building workshops for EV technicians</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/outreach_vector_ideathon-800.webp" srcset="./graphics/web/outreach_vector_ideathon-800.webp 669w, ./graphics/web/outreach_vector_ideathon-1600.webp 669w" sizes="(max-width: 640px) 92vw, 420px" width="669" height="388" alt="At the VECTOR Ideathon" onclick="openModal('./graphics/web/outreach_vector_ideathon-1600.webp', 'VECTOR Ideathon, NPR 20,000 funding')">
-              <figcaption>VECTOR Ideathon, NPR 20,000 funding</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/outreach_vector_hackathon-800.webp" srcset="./graphics/web/outreach_vector_hackathon-800.webp 669w, ./graphics/web/outreach_vector_hackathon-1600.webp 669w" sizes="(max-width: 640px) 92vw, 420px" width="669" height="388" alt="Hackathon certificates and winner's medal" onclick="openModal('./graphics/web/outreach_vector_hackathon-1600.webp', 'Hackathon participation and win at VECTOR')">
-              <figcaption>Hackathon win at VECTOR</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/outreach_iit_madras-800.webp" srcset="./graphics/web/outreach_iit_madras-800.webp 669w, ./graphics/web/outreach_iit_madras-1600.webp 669w" sizes="(max-width: 640px) 92vw, 420px" width="669" height="388" alt="Visit to IIT Madras" onclick="openModal('./graphics/web/outreach_iit_madras-1600.webp', 'Visit to IIT Madras')">
-              <figcaption>Visit to IIT Madras</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/outreach_rufest-800.webp" srcset="./graphics/web/outreach_rufest-800.webp 669w, ./graphics/web/outreach_rufest-1600.webp 669w" sizes="(max-width: 640px) 92vw, 420px" width="669" height="388" alt="RU FEST 2026 launch event" onclick="openModal('./graphics/web/outreach_rufest-1600.webp', 'RU FEST 2026')">
-              <figcaption>RU FEST 2026</figcaption>
-            </figure>
-            <figure class="media-tile">
-              <img loading="lazy" decoding="async" src="./graphics/web/outreach_reset_poster-800.webp" srcset="./graphics/web/outreach_reset_poster-800.webp 669w, ./graphics/web/outreach_reset_poster-1600.webp 669w" sizes="(max-width: 640px) 92vw, 420px" width="669" height="388" alt="Lab poster at ReSET 2026" onclick="openModal('./graphics/web/outreach_reset_poster-1600.webp', 'Lab poster at ReSET 2026, by R. Pathak, N. Gautam and A. Haq')">
-              <figcaption>Lab poster at ReSET 2026 (R. Pathak, N. Gautam, A. Haq)</figcaption>
-            </figure>
-          </div>
-          <p class="text-sm text-gray-300 mt-5">I am always open to working with professors, research labs and companies in this area.</p>
-          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request%3A%20Battery%20Innovation%20Lab%20research"
-             class="block mt-4 bg-[var(--primary-blue)] text-black px-4 py-3 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
-            Request Research Details
-          </a>
-        </div>
-      </div><!-- /research 02 -->
- 
-
-      <!-- ===== RESEARCH 03 : UNIFIED ANFIS-BASED AVR–LFC CONTROL ===== -->
-      <div class="research-block" id="anfis-research">
-        <div class="research-header">
-          <span class="research-index orbitron">03</span>
-          <div class="research-heading">
-            <h3 class="research-title orbitron">Unified ANFIS-Based AVR–LFC Control</h3>
-            <p class="research-sub">MATLAB/Simulink comparison of ANFIS and PID for combined voltage and frequency regulation in interconnected systems.</p>
-          </div>
-          <span class="research-status orbitron">COMPLETED</span>
-        </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
-        <!-- WHAT -->
-        <div class="project-card">
-          <div class="hud-corner tl"></div>
-          <div class="hud-corner tr"></div>
-          <div class="hud-corner bl"></div>
-          <div class="hud-corner br"></div>
-          <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">WHAT: Unified ANFIS-Based AVR–LFC Control for Modern Power Systems</h3>
-          <p class="text-sm mb-4">Developed an integrated MATLAB/Simulink framework to compare ANFIS and PID controllers for unified Automatic Voltage Regulation (AVR) and Load Frequency Control (LFC) in interconnected power systems. This work investigates how intelligent adaptive control responds to cross-coupled voltage–frequency dynamics under load fluctuations. <br> The MATLAB simulation environment models the generator swing dynamics, excitation and governor loop interconnection and per-unit (PU) load disturbances. Research outcomes involved nonlinear interactions between voltage and frequency control, the influence of inertia and damping on system stability, and the feasibility of ANFIS as a unified controller replacing traditional PID-only strategies.</p>
-
-          <div class="relative overflow-hidden mt-4 rounded-lg" style="height:240px;border:1px solid var(--accent-cyan)">
-            <div class="carousel-container" id="anfis-what-carousel" style="transform: translateX(0%);">
-              <div class="carousel-item">
-                <img loading="lazy" decoding="async" src="./graphics/web/avr2-800.webp" srcset="./graphics/web/avr2-800.webp 800w, ./graphics/web/avr2-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="432" alt="Cross-Coupled AVR-LFC System Model (PID)" class="cursor-pointer" onclick="openModal('./graphics/web/avr2-1600.webp', 'Matlab PID based control architecture')">
-              </div>
-              <div class="carousel-item">
-                <img loading="lazy" decoding="async" src="./graphics/web/avr3-800.webp" srcset="./graphics/web/avr3-800.webp 800w, ./graphics/web/avr3-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="380" alt="Cross-Coupled AVR-LFC System Model (ANFIS)" class="cursor-pointer" onclick="openModal('./graphics/web/avr3-1600.webp', 'Matlab ANFIS based control architecture')">
-              </div>
-            </div>
-            <button onclick="slideCarousel('anfis-what-carousel', -1)" class="carousel-btn prev">‹</button>
-            <button onclick="slideCarousel('anfis-what-carousel', 1)" class="carousel-btn next">›</button>
-          </div>
-          <p class="text-xs text-center mt-2">PID and ANFIS control architecture in MATLAB</p>
-
-          <div class="mb-4 mt-6">
-            <img loading="lazy" decoding="async" src="./graphics/web/anfis6-800.webp" srcset="./graphics/web/anfis6-800.webp 800w, ./graphics/web/anfis6-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="500" alt="PID Controller Tuning" class="project-image rounded cursor-pointer" style="border:1px solid var(--accent-cyan)" onclick="openModal('./graphics/web/anfis6-1600.webp', 'PID Controller Tuning')">
-            <p class="text-xs text-center mt-2">PID Controller Tuning</p>
-          </div>
-        </div>
-
-        <!-- HOW -->
-        <div class="project-card hologram">
-          <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">HOW: Modular MATLAB Simulink Framework for Control Simulation</h3>
-          <div class="space-y-3">
-            <div class="flex items-start">
-              <div class="w-4 h-4 mr-3 mt-1 flex-shrink-0" style="border:1px solid var(--accent-cyan)"></div>
-              <span class="text-sm">Implemented unified AVR–LFC system dynamics including synchronous generator swing equations, governor–turbine models, exciter–AVR loops and definition of system constants.</span>
-            </div>
-            <div class="flex items-start">
-              <div class="w-4 h-4 mr-3 mt-1 flex-shrink-0" style="border:1px solid var(--accent-cyan)"></div>
-              <span class="text-sm">Developed two separate control scenarios: <br>• Baseline tuned PID control.<br>• Unified ANFIS controller, trained using hybrid learning to adapt membership functions and rules based on system disturbances.</span>
-            </div>
-            <div class="flex items-start">
-              <div class="w-4 h-4 mr-3 mt-1 flex-shrink-0" style="border:1px solid var(--accent-cyan)"></div>
-              <span class="text-sm">Observed effects on system voltage, frequency and control dynamics during load fluctuation scenarios and variable inertia/damping intensities, enabling sensitivity studies on settling time, overshoot, and frequency–voltage stability.</span>
-            </div>
-          </div>
-
-          <div class="mb-4 mt-6">
-            <img loading="lazy" decoding="async" src="./graphics/web/avr1-800.webp" srcset="./graphics/web/avr1-800.webp 710w, ./graphics/web/avr1-1600.webp 710w" sizes="(max-width: 768px) 92vw, 50vw" width="710" height="781" alt="ANFIS Architecture" class="project-image rounded cursor-pointer" style="border:1px solid var(--accent-cyan)" onclick="openModal('./graphics/web/avr1-1600.webp', 'ANFIS Architecture')">
-            <p class="text-xs text-center mt-2">ANFIS Controller Neural Network Layering</p>
-          </div>
-          <div class="mb-4">
-            <img loading="lazy" decoding="async" src="./graphics/web/anfis7-800.webp" srcset="./graphics/web/anfis7-800.webp 800w, ./graphics/web/anfis7-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="500" alt="PID Values Tuned" class="project-image rounded cursor-pointer" style="border:1px solid var(--accent-cyan)" onclick="openModal('./graphics/web/anfis7-1600.webp', 'Kp - Ki - Kd Tuned Values')">
-            <p class="text-xs text-center mt-2">Kp - Ki - Kd Tuned Values</p>
-          </div>
-        </div>
-
-        <!-- RESULTS -->
-        <div class="project-card">
-          <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">RESULTS: Performance Comparison &amp; Sensitivity Analysis</h3>
-          <div class="space-y-4">
-            <div class="p-3 rounded" style="background:rgba(0,128,0,0.2)">
-              <div class="text-sm font-bold">Cross-Coupling Validation</div>
-              <div class="text-xs">Mathematically modeled and observed how frequency deviations affect terminal voltage and how voltage disturbances propagate into frequency response.</div>
-            </div>
-            <div class="p-3 rounded" style="background:rgba(0,0,128,0.2)">
-              <div class="text-sm font-bold">Controller Performance in Transient Dynamics and Low-Inertia Systems</div>
-              <div class="text-xs">ANFIS consistently delivers faster settling times and lower overshoot with smoother damping (critical for low-inertia systems). It maintains high stability through automatic adaptation to varying inertia/damping, eliminating the manual retuning required by PID.</div>
-            </div>
-            <div class="p-3 rounded" style="background:rgba(128,0,0,0.2)">
-              <div class="text-sm font-bold">Unified Controller Feasibility</div>
-              <div class="text-xs">Results demonstrate that a single ANFIS controller, complemented by P and I feedback (used to feed the change in speed into the LFC loop), can effectively regulate both AVR and LFC simultaneously. Although the cross-coupled effect is relatively small, it still exists, and modeling it highlights the novelty of this work.</div>
-            </div>
-          </div>
-
-          <div class="mb-4 mt-6">
-            <img loading="lazy" decoding="async" src="./graphics/web/avr5-800.webp" srcset="./graphics/web/avr5-800.webp 800w, ./graphics/web/avr5-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="336" alt="Graphical Output" class="project-image rounded cursor-pointer" style="border:1px solid var(--accent-cyan)" onclick="openModal('./graphics/web/avr5-1600.webp', 'Graphical Output')">
-            <p class="text-xs text-center mt-2">(Voltage/Frequency) vs Time Responses of Different Controllers</p>
-          </div>
-
-          <div class="relative overflow-hidden mt-4 rounded-lg" style="height:240px;border:1px solid var(--accent-cyan)">
-            <div class="carousel-container" id="anfis-results-carousel" style="transform: translateX(0%);">
-              <div class="carousel-item">
-                <img loading="lazy" decoding="async" src="./graphics/web/avr4-800.webp" srcset="./graphics/web/avr4-800.webp 800w, ./graphics/web/avr4-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="431" alt="Voltage Response" class="cursor-pointer" onclick="openModal('./graphics/web/avr4-1600.webp', 'System Voltage Response')">
-              </div>
-              <div class="carousel-item">
-                <img loading="lazy" decoding="async" src="./graphics/web/anfis8-800.webp" srcset="./graphics/web/anfis8-800.webp 800w, ./graphics/web/anfis8-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="500" alt="Frequency Response" class="cursor-pointer" onclick="openModal('./graphics/web/anfis8-1600.webp', 'System Frequency Response')">
-              </div>
-            </div>
-            <button onclick="slideCarousel('anfis-results-carousel', -1)" class="carousel-btn prev">‹</button>
-            <button onclick="slideCarousel('anfis-results-carousel', 1)" class="carousel-btn next">›</button>
-          </div>
-          <p class="text-xs text-center mt-2">System voltage and frequency responses</p>
-        </div>
-      </div>
-
-      </div><!-- /research 03 -->
-
-      <!-- ===== RESEARCH 04 : VSM CONTROL OF AN ISLANDED GRID-FORMING INVERTER (IOEGC 19 paper) ===== -->
-      <div class="research-block" id="vsm-research">
-        <div class="research-header">
-          <span class="research-index orbitron">04</span>
-          <div class="research-heading">
-            <h3 class="research-title orbitron">Virtual Synchronous Machine Control of an Islanded Grid-Forming Inverter</h3>
-            <p class="research-sub">Undergraduate thesis paper, published in the Proceedings of the 19th IOE Graduate Conference (IOEGC 19), 2026. D. Poudel, B. Sapkota, S. Gautam, K. Upadhyay and S. Dhami.</p>
-          </div>
-          <span class="research-status orbitron">PUBLISHED · IOEGC 19</span>
-        </div>
-
-        <!-- Row 1: question + topology, key facts -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-          <div class="lg:col-span-2 project-card hologram">
-            <div class="hud-corner tl"></div>
-            <div class="hud-corner tr"></div>
-            <div class="hud-corner bl"></div>
-            <div class="hud-corner br"></div>
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">THE QUESTION</h3>
-            <p class="text-sm mb-3">Inverters store no rotating energy, so as they replace synchronous generators the same power imbalance moves the grid frequency faster. A grid-forming inverter sets the voltage and frequency itself, and a virtual synchronous machine (VSM) does it by solving a generator's swing equation inside its control.</p>
-            <p class="text-sm mb-4">This paper asks which part of such a controller shapes each response when the inverter is the <strong>only source of an island</strong>. A dq-frame VSM with cascaded voltage and current loops was modelled in MATLAB/Simulink and tested under a 50% load step and a one-cycle single line-to-ground fault.</p>
-            <figure class="fig-wide">
-              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig1_topology-800.webp" srcset="./graphics/web/vsm_fig1_topology-800.webp 800w, ./graphics/web/vsm_fig1_topology-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="251" alt="System topology and structure of the VSM controller" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig1_topology-1600.webp', 'Fig. 1: System topology and structure of the VSM controller')">
-              <figcaption>Fig. 1: System topology and controller structure. The angle θ from the virtual inertia block drives both dq transformations, so no PLL is needed.</figcaption>
-            </figure>
-          </div>
-
-          <div class="project-card" style="border-color:var(--warning-amber)">
-            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--warning-amber)">MODEL AT A GLANCE</h3>
-            <ul class="spec-list">
-              <li><span>Inverter</span>Two-level IGBT, 400 V, 50 Hz, 800 V DC link</li>
-              <li><span>Modulation</span>SPWM, 10 kHz carrier, index about 0.82</li>
-              <li><span>Filter</span>LCL: 9 mH, 5.968 µF with 6.22 Ω damping, 2.7 mH; resonance 1.43 kHz</li>
-              <li><span>Inner loops</span>dq-frame PI voltage loop with load-current feed-forward, PI current loop with decoupling</li>
-              <li><span>Outer loop</span>Swing equation J·df/dt = P<sub>ref</sub> − P + K<sub>ω</sub>(f<sub>0</sub> − f) − K<sub>d</sub>(f − f<sub>L</sub>)</li>
-              <li><span>Case 1</span>10 kW base load, +5 kW RL step at 1.0 s, released at 1.7 s</li>
-              <li><span>Case 2</span>Phase A to ground for one cycle, 0.10 to 0.12 s, at about 12 kW</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Row 2: how, case 1, case 2 -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-          <div class="project-card hologram">
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--warning-amber)">HOW: THE SIMULINK MODEL</h3>
-            <figure class="fig-wide mb-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig3_simulink-800.webp" srcset="./graphics/web/vsm_fig3_simulink-800.webp 800w, ./graphics/web/vsm_fig3_simulink-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="437" alt="Simulink model of the VSM controller" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig3_simulink-1600.webp', 'Fig. 3: Simulink model of the VSM controller')">
-              <figcaption>Fig. 3: The four control blocks in Simulink.</figcaption>
-            </figure>
-            <ol class="step-list">
-              <li><strong>abc to dq.</strong> Measured voltages and currents are transformed with the angle θ from the virtual rotor.</li>
-              <li><strong>Voltage and current loops.</strong> Two cascaded PI loops per axis, then back to abc and SPWM.</li>
-              <li><strong>Power control.</strong> P and Q through a 1 ms low-pass filter and near-isochronous droop.</li>
-              <li><strong>Virtual inertia.</strong> The swing equation gives the frequency f and integrates it to θ.</li>
-            </ol>
-            <figure class="fig-wide mt-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig4_cases-800.webp" srcset="./graphics/web/vsm_fig4_cases-800.webp 800w, ./graphics/web/vsm_fig4_cases-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="799" alt="Study-case arrangements for load switching and the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig4_cases-1600.webp', 'Fig. 4: Study cases, load switching (top) and SLG fault (bottom)')">
-              <figcaption>Fig. 4: Load switching (Case 1) and SLG fault (Case 2).</figcaption>
-            </figure>
-          </div>
-
-          <div class="project-card">
-            <div class="hud-corner tl"></div>
-            <div class="hud-corner tr"></div>
-            <div class="hud-corner bl"></div>
-            <div class="hud-corner br"></div>
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--accent-cyan)">CASE 1: 50% LOAD STEP</h3>
-            <figure class="fig-wide mb-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig7_freq_loadstep-800.webp" srcset="./graphics/web/vsm_fig7_freq_loadstep-800.webp 800w, ./graphics/web/vsm_fig7_freq_loadstep-1600.webp 1305w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="364" alt="Frequency response during the load change" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig7_freq_loadstep-1600.webp', 'Fig. 7: Frequency response during the load change')">
-              <figcaption>Fig. 7: Frequency during the load step (time in s).</figcaption>
-            </figure>
-            <div class="stat-row">
-              <div class="stat"><b>49.865 Hz</b><span>lowest point, 30 ms after the step</span></div>
-              <div class="stat"><b>≈0.2 s</b><span>back within ±5 mHz of 50 Hz</span></div>
-              <div class="stat"><b>6.31%</b><span>dip in the d-axis voltage</span></div>
-            </div>
-            <p class="text-sm mt-4">The frequency dips, overshoots once to about 50.05 Hz and settles. With one source the load fixes the inverter's power, so this path is set by the swing-equation gains and the inner-loop transient, not by stored energy.</p>
-            <p class="text-sm mt-3">RoCoF depends on the window: about <strong>4.5 Hz/s over 30 ms</strong> but under <strong>0.3 Hz/s over 500 ms</strong>. A RoCoF figure only means something with its window.</p>
-            <figure class="fig-wide mt-4">
-              <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig5_waveforms-800.webp" srcset="./graphics/web/vsm_fig5_waveforms-800.webp 800w, ./graphics/web/vsm_fig5_waveforms-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="368" alt="Inverter output phase voltages and currents" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig5_waveforms-1600.webp', 'Fig. 5: Inverter output phase voltages and currents, 0 to 0.2 s')">
-              <figcaption>Fig. 5: Balanced, sinusoidal output within the first cycle after start-up.</figcaption>
-            </figure>
-          </div>
-
-          <div class="project-card">
-            <h3 class="orbitron text-xl font-bold mb-4" style="color:var(--success-green)">CASE 2: LINE-TO-GROUND FAULT</h3>
-            <div class="relative overflow-hidden rounded-lg fig-carousel" style="border:1px solid var(--accent-cyan)">
-              <div class="carousel-container" id="vsm-fault-carousel" style="transform: translateX(0%);">
-                <div class="carousel-item">
-                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig8_power_fault-800.webp" srcset="./graphics/web/vsm_fig8_power_fault-800.webp 800w, ./graphics/web/vsm_fig8_power_fault-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="381" alt="Active power during the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig8_power_fault-1600.webp', 'Fig. 8: Active power during the SLG fault from 0.10 to 0.12 s (time in ms)')">
-                </div>
-                <div class="carousel-item">
-                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig9_vd_fault-800.webp" srcset="./graphics/web/vsm_fig9_vd_fault-800.webp 800w, ./graphics/web/vsm_fig9_vd_fault-1600.webp 1257w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="396" alt="Controller signals during the SLG fault" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig9_vd_fault-1600.webp', 'Fig. 9: Vd, Vd,ref and error during the SLG fault (V; time in s)')">
-                </div>
-                <div class="carousel-item">
-                  <img loading="lazy" decoding="async" src="./graphics/web/vsm_fig10_freq_fault-800.webp" srcset="./graphics/web/vsm_fig10_freq_fault-800.webp 800w, ./graphics/web/vsm_fig10_freq_fault-1600.webp 1280w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="388" alt="Frequency in the fault case" class="cursor-pointer" onclick="openModal('./graphics/web/vsm_fig10_freq_fault-1600.webp', 'Fig. 10: Frequency in the Case 2 run (time in s)')">
-                </div>
-              </div>
-              <button onclick="slideCarousel('vsm-fault-carousel', -1)" class="carousel-btn prev" aria-label="Previous figure">‹</button>
-              <button onclick="slideCarousel('vsm-fault-carousel', 1)" class="carousel-btn next" aria-label="Next figure">›</button>
-            </div>
-            <p class="text-xs text-center mt-2 text-gray-300">Figs. 8 to 10: active power, d-axis voltage and frequency during the fault.</p>
-            <div class="stat-row mt-4">
-              <div class="stat"><b>2.2×</b><span>peak power vs. pre-fault (8.7 to 26.75 kW at 100 Hz)</span></div>
-              <div class="stat"><b>195–480 V</b><span>d-axis voltage swing during the fault</span></div>
-              <div class="stat"><b>35 / 40 ms</b><span>voltage, then power, settle after clearing</span></div>
-            </div>
-            <p class="text-sm mt-4">The negative sequence shows up in the dq frame as a 100 Hz ripple that PI loops cannot reject, so power and voltage oscillate until the fault clears. Recovery then follows the control cascade: voltage first, power next, frequency last (by about 0.3 s).</p>
-          </div>
-        </div>
-
-        <!-- Row 3: results table + what it means -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          <div class="project-card">
-            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--accent-cyan)">MEASURED PERFORMANCE (TABLE 2)</h3>
-            <div class="table-scroll">
-              <table class="data-table">
-                <thead><tr><th>Index</th><th>Value</th></tr></thead>
-                <tbody>
-                  <tr class="group-row"><td colspan="2">Case 1: +5 kW at 1.0 s, −5 kW at 1.7 s</td></tr>
-                  <tr><td>Frequency extremes</td><td>49.865 Hz after the step, 50.145 Hz after the release</td></tr>
-                  <tr><td>Back within ±5 mHz</td><td>≈0.2 s after each switching</td></tr>
-                  <tr><td>RoCoF</td><td>≈4.5 Hz/s over 30 ms; &lt;0.3 Hz/s over 500 ms</td></tr>
-                  <tr><td>d-axis voltage V<sub>d</sub></td><td>Dip of 6.31%, from 326.6 V to 306 V</td></tr>
-                  <tr class="group-row"><td colspan="2">Case 2: phase A to ground, 0.10 to 0.12 s</td></tr>
-                  <tr><td>Frequency extremes</td><td>49.87 Hz and 50.08 Hz</td></tr>
-                  <tr><td>Back within ±5 mHz</td><td>By t ≈ 0.3 s</td></tr>
-                  <tr><td>Active power</td><td>8.7 to 26.75 kW at 100 Hz, from ≈12 kW</td></tr>
-                  <tr><td>d-axis voltage V<sub>d</sub></td><td>195 to 480 V; error up to ≈150 V</td></tr>
-                  <tr><td>Settling after clearing</td><td>Error ≈35 ms, power ≈40 ms</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="text-xs text-gray-400 mt-2">All voltages and currents are peak phase values.</p>
-          </div>
-
-          <div class="project-card hologram">
-            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--success-green)">WHAT IT MEANS</h3>
-            <div class="space-y-4">
-              <div class="p-3 rounded" style="background:rgba(0,128,0,0.2)">
-                <div class="text-sm font-bold">In an island, virtual inertia is a tuning knob</div>
-                <div class="text-xs">With one source, the swing equation behaves like a first-order lag with time constant J/(K<sub>ω</sub> + K<sub>d</sub>), the same form as droop control with a power filter. Choose those gains for the speed of the frequency response. Measuring real inertial support needs a second source in the model.</div>
-              </div>
-              <div class="p-3 rounded" style="background:rgba(0,0,128,0.2)">
-                <div class="text-sm font-bold">Fault ride-through lives in the inner loops</div>
-                <div class="text-xs">The fast electrical transient, which decides whether the inverter survives, is set by the voltage and current loops. Negative-sequence control and current limiting should be designed before the swing-equation gains are tuned.</div>
-              </div>
-              <div class="p-3 rounded" style="background:rgba(128,0,0,0.2)">
-                <div class="text-sm font-bold">Link to battery research</div>
-                <div class="text-xs">In a battery-backed grid-forming inverter, every burst of virtual inertia is a current pulse on the battery. That is where this work meets the second-life battery research above.</div>
-              </div>
-              <div class="p-3 rounded" style="background:rgba(64,0,64,0.25)">
-                <div class="text-sm font-bold">Next steps</div>
-                <div class="text-xs">Add negative-sequence control and a current limiter, test more fault types and durations after start-up has settled, map the effect of the swing-equation gains, add a second source, and run hardware-in-the-loop tests.</div>
-              </div>
-            </div>
-            <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request%3A%20VSM%20grid-forming%20inverter%20paper%20(IOEGC%2019)"
-               class="block mt-6 bg-[var(--primary-blue)] text-black px-4 py-3 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
-              Request the Full Paper
-            </a>
-          </div>
-        </div>
-
-      </div><!-- /research 04 -->
-
-      <!-- ===== RESEARCH 05 : AI-INTEGRATED HOME AUTOMATION SYSTEM ===== -->
-      <div class="research-block">
-        <div class="research-header">
-          <span class="research-index orbitron">05</span>
-          <div class="research-heading">
-            <h3 class="research-title orbitron">AI-Integrated Home Automation System</h3>
-            <p class="research-sub">ESP32 hardware with an MQTT telemetry loop and a server-side learning model — two national hackathon wins.</p>
-          </div>
-          <span class="research-status orbitron">PROJECT · COMPLETED</span>
-        </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
-        <!-- LEFT: BIG FLOWCHART + TEXT (2-column span) -->
-        <div class="lg:col-span-2 project-card hologram rounded-xl overflow-hidden shadow-lg" style="border-color:var(--accent-cyan)">
-          <h3 class="orbitron text-xl font-bold p-4" style="color:var(--warning-amber)">
-            COMPLETE WORKING STRUCTURE (AI-INTEGRATED HOME AUTOMATION SYSTEM)
-          </h3>
-
-          <div class="mb-4 px-4 relative group">
-            <img loading="lazy" decoding="async"
-              src="./graphics/web/project_ai_automation-800.webp" srcset="./graphics/web/project_ai_automation-800.webp 800w, ./graphics/web/project_ai_automation-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="369"
-              alt="AI Home Automation Flowchart"
-              class="w-full h-96 object-contain rounded-lg cursor-pointer shadow-xl"
-              style="border:2px solid var(--accent-cyan)"
-              onclick="openModal('./graphics/web/project_ai_automation-1600.webp', 'AI Home Automation Flowchart')">
-
-            <a href="https://github.com/elexwizz447/dipesh_officialwebsite/blob/main/graphics/project_ai_automation.png" target="_blank" rel="noopener"
-               class="absolute top-6 right-6 bg-white/20 backdrop-blur-md hover:bg-white/40 text-white px-5 py-3 rounded-xl text-sm font-bold hover-reveal opacity-0 group-hover:opacity-100 focus:opacity-100 transition-all duration-300 flex items-center gap-2 shadow-xl">
-              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.67 3.64L12 8.55l3.33-4.91L22 13.64l-9.67 6.45L2.67 13.64 8.67 3.64z"/></svg>
-              View Flowchart
-            </a>
-          </div>
-
-          <div class="px-6 pb-6 text-sm space-y-3 text-gray-300">
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> Built a working AI-enabled home automation system using an ESP32, relay module, and sensors — capable of remote control and AI-driven local automation.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> ESP32 performs lightweight inference with coefficients pushed OTA; heavy preprocessing and retraining occur on a server to improve accuracy over time.</p>
-            <p class="flex items-start"><span class="mr-2" style="color:var(--accent-cyan)">•</span> CADIO/cloud used for user setup and voice integration (Google Home / Alexa). Manual physical override always has local priority and is logged for retraining.</p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 pb-6">
-            <div class="p-5 rounded-lg" style="background:rgba(0,255,136,0.1);border:1px solid var(--success-green)">
-              <h4 class="text-sm font-bold mb-3" style="color:var(--success-green)">HARDWARE PROTOTYPE AND DATA COLLECTION</h4>
-              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
-                <img loading="lazy" decoding="async" src="./graphics/web/Picture3-800.webp" srcset="./graphics/web/Picture3-800.webp 800w, ./graphics/web/Picture3-1600.webp 1200w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="600" alt="ESP32 + Relay Module" class="w-full h-full object-contain cursor-pointer" onclick="openModal('./graphics/web/Picture3-1600.webp', 'ESP32 + Relay Module')">
-              </div>
-              <p class="text-xs text-center text-gray-300 mb-3">Market ready Device — Internal Components/Electronics</p>
-              <div class="text-xs space-y-2 text-gray-300">
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> ESP32 reads sensors (occupancy, temperature, light) and publishes telemetry via MQTT to the AI server.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Initial dataset captured via Arduino + PLX-DAQ and used for logistic regression training and validation.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Manual override events are recorded to refine user-preference models during retraining.</p>
-              </div>
-            </div>
-
-            <div class="p-5 rounded-lg" style="background:rgba(64,0,64,0.15);border:1px solid #9333ea">
-              <h4 class="text-sm font-bold mb-3" style="color:#c084fc">REAL-TIME CONTROL LOOP &amp; AI (Data → Decision → Actuation)</h4>
-              <div class="relative overflow-hidden mb-3 rounded" style="height:160px;border:1px solid var(--accent-cyan)">
-                <img loading="lazy" decoding="async" src="./graphics/web/power2-800.webp" srcset="./graphics/web/power2-800.webp 800w, ./graphics/web/power2-1600.webp 1299w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="605" alt="Hackathon Win" class="w-full h-full object-contain cursor-pointer" onclick="openModal('./graphics/web/power2-1600.webp', 'National Hackathon Win')">
-              </div>
-              <p class="text-xs text-center text-gray-300 mb-3">National Hackathon Win on Project</p>
-              <div class="text-xs space-y-2 text-gray-300">
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> ESP32 publishes telemetry to telemetry/{device_id}; the AI server ingests, preprocesses, and runs logistic regression to compute probability p.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Decision logic applies hysteresis and checks manual overrides; final commands published to cmd/{device_id}.</p>
-                <p class="flex items-start"><span class="mr-2" style="color:#c084fc">•</span> Final ON/OFF decision is published back to the ESP32 and relay, then end-device actuation is achieved.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- RIGHT COLUMN -->
-        <div class="grid grid-cols-1 gap-6 auto-rows-min">
-          <div class="project-card hologram rounded-xl p-5" style="border-color:var(--accent-cyan)">
-            <h3 class="orbitron text-lg font-bold mb-4" style="color:var(--warning-amber)">
-              PHASES OF DEVELOPMENT
-            </h3>
-            <p class="text-sm leading-relaxed text-gray-300">
-              For demonstration and evaluation, we used a hybrid control architecture. The CADIO cloud / Google Home–based direct-control pipeline
-              <code>(User App / CADIO Cloud → MQTT Command → ESP32 → Safety / Override Check → Relay → Output)</code>
-              was tested successfully on real hardware and provided reliable manual and voice-driven operation.
-              The next phase introduced the AI-driven autonomous loop
-              <code>(Sensors → ESP32 → MQTT Telemetry → AI Server → Logistic Regression → Decision Logic → MQTT Command → ESP32 → Relay → Output)</code>
-              which added a full automation layer on top of the traditional control system.
-            </p>
-          </div>
-
-          <div class="project-card rounded-xl overflow-hidden shadow-lg flex flex-col" style="border-color:var(--accent-cyan)">
-            <h3 class="orbitron text-lg font-bold p-3" style="color:var(--success-green)">
-              Control Architecture
-            </h3>
-            <div class="flex-1 p-3 flex items-center justify-center relative group" style="min-height:400px;background:rgba(255,255,255,0.05)">
-              <img loading="lazy" decoding="async" src="./graphics/web/Picture4-800.webp" srcset="./graphics/web/Picture4-800.webp 800w, ./graphics/web/Picture4-1600.webp 820w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="1099" alt="System Diagram and Messages" class="max-w-full object-contain cursor-pointer m-auto" style="max-height:380px" onclick="openModal('./graphics/web/Picture4-1600.webp', 'System Diagram and Messages')">
-            </div>
-            <div class="px-4 pb-4 text-xs space-y-2 text-gray-300">
-              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Sample telemetry: <code>{"device":"room1_esp32","ts":"2025-11-21T12:00:00Z","occupancy":1,"temp":24.6}</code></p>
-              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Command format: <code>{"cmd":"SET","device":"room1_esp32","action":"ON","confidence":0.87}</code></p>
-              <p class="flex items-start"><span class="mr-2" style="color:var(--success-green)">•</span> Limitation: although the AI layer enabled free automation, some AI actions still conflicted with manual overrides, even with a safety layer prioritizing user commands. This can be improved by adopting stronger preference-learning and context-aware models.</p>
-            </div>
-          </div>
-
-          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Request AI Home Automation Report"
-             class="block bg-[var(--primary-blue)] text-black px-4 py-2 rounded font-bold hover:bg-[var(--accent-cyan)] transition-all w-full text-center orbitron">
-            Request Full Project Report
-          </a>
-        </div>
-      </div>
-      </div><!-- /research 05 -->
-
     </div>
   </section>
 
+  <style>
+    /* ===== Section heading ===== */
+    .section-title-edu {
+      font-size: 2.3rem;
+      color: #dff6ff;
+      text-align: center;
+      margin-bottom: 8px;
+      letter-spacing: 0.16em;
+      text-shadow: 0 0 22px rgba(0, 212, 255, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .status-indicator-edu {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      background: #00ff88;
+      box-shadow: 0 0 14px rgba(0, 255, 136, 0.85);
+      animation: pulse-edu 2s infinite;
+    }
+    .status-active-edu { background: #00ff88; }
+
+    @keyframes pulse-edu { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+    /* ===== Outer frame ===== */
+    .education-container-box {
+      position: relative;
+      border: 1px solid rgba(0, 212, 255, 0.45);
+      border-radius: 14px;
+      padding: 38px 34px 34px;
+      background: linear-gradient(180deg, rgba(4, 16, 26, 0.88), rgba(2, 8, 14, 0.92));
+      box-shadow: 0 0 44px rgba(0, 212, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(6px);
+      margin-top: 34px;
+    }
+
+    /* ===== Group labels ===== */
+    .edu-group-head {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 0 0 22px;
+    }
+    .edu-group-head-fund { margin-top: 40px; }
+
+    .edu-group-rule {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.45), transparent);
+    }
+
+    .edu-group-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.34em;
+      color: #6fd6f5;
+      white-space: nowrap;
+    }
+
+    .edu-group-head-fund .edu-group-rule {
+      background: linear-gradient(90deg, transparent, rgba(196, 154, 78, 0.45), transparent);
+    }
+    .edu-group-head-fund .edu-group-title { color: #c9a227; }
+
+    /* ===== Cards ===== */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .edu-card {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 22px;
+      border: 1px solid rgba(0, 212, 255, 0.22);
+      border-left: 3px solid #00a8cc;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.025);
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    }
+
+    @media (pointer: fine) {
+      .edu-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(0, 212, 255, 0.5);
+        background: rgba(0, 212, 255, 0.045);
+        box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+      }
+      .edu-card-fund:hover {
+        border-color: rgba(201, 162, 39, 0.55);
+        background: rgba(201, 162, 39, 0.05);
+      }
+    }
+
+    .edu-card-fund { border-left-color: #c9a227; }
+
+    /* ===== Logo ===== */
+    .edu-logo-box {
+      width: 76px;
+      height: 76px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      overflow: hidden;
+    }
+    .edu-logo { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+    .edu-logo-box .img-placeholder { min-height: 0; height: 100% !important; width: 100%; border: none; font-size: 0.4rem; padding: 2px; }
+
+    /* ===== Text ===== */
+    .edu-body { flex: 1; min-width: 0; }
+
+    .edu-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 9px;
+    }
+
+    .edu-tag {
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7fdcf5;
+      border: 1px solid rgba(0, 212, 255, 0.4);
+      border-radius: 3px;
+      padding: 3px 8px;
+      line-height: 1;
+    }
+    .edu-card-fund .edu-tag { color: #d9b757; border-color: rgba(201, 162, 39, 0.45); }
+
+    .edu-period {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #7b909e;
+    }
+
+    .edu-title {
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      letter-spacing: 0.015em;
+      margin: 0 0 5px;
+    }
+
+    .edu-institution {
+      font-size: 0.9rem;
+      color: #9fb6c6;
+      line-height: 1.4;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .edu-divider {
+      height: 1px;
+      width: 44px;
+      background: rgba(255, 255, 255, 0.16);
+      margin: 14px 0 12px;
+    }
+
+    .edu-award {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #7fdcf5;
+      letter-spacing: 0.04em;
+      margin: 0 0 5px;
+    }
+    .edu-award::before { content: '◆ '; font-size: 0.66rem; opacity: 0.75; }
+
+    .edu-amount {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #d9b757;
+      letter-spacing: 0.06em;
+      margin: 0 0 5px;
+    }
+
+    .edu-note {
+      font-size: 0.82rem;
+      color: #8397a5;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 1024px) {
+      .edu-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .section-title-edu { font-size: 1.5rem; letter-spacing: 0.1em; }
+      .education-container-box { padding: 22px 16px; margin-top: 22px; }
+      .edu-group-title { font-size: 0.68rem; letter-spacing: 0.22em; white-space: normal; text-align: center; }
+      .edu-group-head-fund { margin-top: 30px; }
+      .edu-card { padding: 16px; gap: 14px; }
+      .edu-logo-box { width: 58px; height: 58px; padding: 6px; }
+      .edu-title { font-size: 1.02rem; }
+      .edu-institution { font-size: 0.84rem; }
+      .edu-amount { font-size: 0.95rem; }
+    }
+  </style>
   <!-- ====================== WORKSHOPS & TEACHING ====================== -->
   <section id="teaching" class="section interests-bg">
     <div class="max-w-7xl mx-auto" style="width:100%">
@@ -3239,7 +3150,7 @@
               <div class="relative overflow-hidden rounded-lg" style="height:230px;border:1px solid var(--accent-cyan)">
                 <div class="carousel-container" id="arduino-carousel" style="transform: translateX(0%);">
                   <div class="carousel-item"><img loading="lazy" decoding="async" src="./graphics/web/arduino3-800.webp" srcset="./graphics/web/arduino3-800.webp 800w, ./graphics/web/arduino3-1600.webp 1152w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="600" alt="Session banner" class="cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/arduino3-1600.webp', 'Session Banner')"></div>
-                  <div class="carousel-item"><img loading="lazy" decoding="async" src="./graphics/web/arduino7-800.webp" srcset="./graphics/web/arduino7-800.webp 712w, ./graphics/web/arduino7-1600.webp 712w" sizes="(max-width: 768px) 92vw, 50vw" width="712" height="534" alt="Physical Arduino" class="cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/arduino7-1600.webp', 'Physical Board')"></div>
+                  <div class="carousel-item"><img loading="lazy" decoding="async" src="./graphics/web/arduino7-800.webp" width="712" height="534" alt="Physical Arduino" class="cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/arduino7-1600.webp', 'Physical Board')"></div>
                   <div class="carousel-item"><img loading="lazy" decoding="async" src="./graphics/web/arduino6-800.webp" srcset="./graphics/web/arduino6-800.webp 800w, ./graphics/web/arduino6-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="600" alt="Training Session" class="cursor-pointer shake-on-hover" onclick="openModal('./graphics/web/arduino6-1600.webp', 'Training Session')"></div>
                 </div>
                 <button onclick="slideCarousel('arduino-carousel', -1)" class="carousel-btn prev">‹</button>
@@ -3540,9 +3451,9 @@
       </div>
 
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#education">Education</a>
-        <a href="#internship">Experience</a>
         <a href="#aerospace">Research</a>
+        <a href="#internship">Experience</a>
+        <a href="#education">Education</a>
         <a href="#teaching">Workshops</a>
         <a href="#awards">Awards</a>
         <a href="#contact">Contact</a>
@@ -3783,37 +3694,59 @@
       return true;
     }
 
-    function renderFrame() {
+    /* Motion is time-based (units per second), so the scene runs at the same calm pace
+       on 60 Hz, 120 Hz and 144 Hz screens. The camera eases toward the scroll position
+       instead of jumping with it. */
+    const SPEED = {
+      aircraftSpin: 0.10,   // rad/s
+      aircraftBob: 0.5,     // rad/s of the bob cycle
+      particles: 0.012,     // rad/s
+      quoteDrift: 1.5,      // units/s toward the camera
+      quoteSpin: 0.06,      // rad/s
+      cameraEase: 1.6       // 1/s, higher follows the scroll faster
+    };
+    let lastFrameTime = 0, elapsed = 0, cameraAngle = 0;
+
+    function renderFrame(now) {
+      now = now || performance.now();
+      const dt = lastFrameTime ? Math.min((now - lastFrameTime) / 1000, 0.05) : 0;
+      lastFrameTime = now;
+      elapsed += dt;
+
       if (aircraft) {
-        aircraft.rotation.y += 0.005;
-        aircraft.position.y = 2 + Math.sin(Date.now() * 0.001) * 0.5;
+        aircraft.rotation.y += SPEED.aircraftSpin * dt;
+        aircraft.position.y = 2 + Math.sin(elapsed * SPEED.aircraftBob) * 0.4;
       }
 
-      particles.forEach(p => { p.rotation.y += 0.001; });
+      particles.forEach(p => { p.rotation.y += SPEED.particles * dt; });
 
       quotes.forEach(quote => {
-        quote.position.z += 0.1;
+        quote.position.z += SPEED.quoteDrift * dt;
         if (quote.position.z > 50) quote.position.z = -100;
-        quote.rotation.y += 0.005;
+        quote.rotation.y += SPEED.quoteSpin * dt;
       });
 
-      camera.position.x = Math.sin(scrollPercent * Math.PI * 2) * 10;
-      camera.position.z = Math.cos(scrollPercent * Math.PI * 2) * 10;
+      // Half an orbit over the whole page, eased
+      const targetAngle = scrollPercent * Math.PI;
+      cameraAngle += (targetAngle - cameraAngle) * (1 - Math.exp(-SPEED.cameraEase * dt));
+      camera.position.x = Math.sin(cameraAngle) * 10;
+      camera.position.z = Math.cos(cameraAngle) * 10;
       camera.lookAt(0, 0, 0);
 
       renderer.render(scene, camera);
     }
 
-    function animate() {
+    function animate(now) {
       if (!renderer || !sceneRunning) return;
       requestAnimationFrame(animate);
-      renderFrame();
+      renderFrame(now);
     }
 
     function startScene() {
       if (!renderer || sceneRunning || reducedMotion) return;
       sceneRunning = true;
-      animate();
+      lastFrameTime = 0;
+      requestAnimationFrame(animate);
     }
 
     function stopScene() { sceneRunning = false; }
@@ -3887,7 +3820,7 @@
       const max = document.documentElement.scrollHeight - window.innerHeight;
       scrollPercent = max > 0 ? scrolled / max : 0;
       dataStreams.forEach(element => {
-        element.style.transform = `translateY(${-(scrolled * 0.5)}px)`;
+        element.style.transform = `translateY(${-(scrolled * 0.15)}px)`;
       });
     }
     window.addEventListener('scroll', () => {
@@ -3902,8 +3835,8 @@
 
     /* ---------- Init ---------- */
     [
-      'work-carousel', 'explanation-carousel', 'table-carousel',
-      'anfis-what-carousel', 'anfis-results-carousel', 'vsm-fault-carousel',
+      'research-carousel', 'outreach-carousel', 'anfis-carousel',
+      'work-carousel', 'explanation-carousel', 'table-carousel', 'vsm-fault-carousel',
       'volunteer-carousel-1', 'domestic-carousel', 'arduino-carousel'
     ].forEach((id, i) => autoSlide(id, 5000 + i * 300));
 
