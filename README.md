@@ -8,7 +8,7 @@ Live at https://elexwizz447.github.io/dipesh_officialwebsite/ (GitHub Pages, ser
 - `assets/css/site.css` holds the photo-layout fixes and the styles for the research blocks.
 - `assets/css/tailwind.css` is the prebuilt Tailwind CSS. It replaces the Tailwind CDN script, which used to compile CSS in every visitor's browser.
 - `assets/fonts/` has Orbitron and Rajdhani, self-hosted under the SIL Open Font License.
-- `assets/Dipesh_Poudel_CV.pdf` is the CV behind the "CV" and "Dossier" buttons. In the public copy, referee emails read "Contact details on request".
+- `assets/Dipesh_Poudel_CV.pdf` is the CV behind the "CV" and "Download CV" buttons. In the public copy, referee emails read "Contact details on request".
 - `assets/papers/` holds the papers behind the "Read article" buttons.
 - `graphics/` keeps the original photos. `graphics/web/` holds the compressed WebP copies that the page actually loads.
 
