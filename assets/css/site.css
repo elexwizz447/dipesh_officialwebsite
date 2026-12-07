@@ -394,3 +394,31 @@
   font-size: 0.64rem;
   letter-spacing: 0.12em;
 }
+
+/* ---------- Key figures as even rows (VSM cases) ---------- */
+.metric-list {
+  margin: 1rem 0 0;
+  border: 1px solid rgba(0, 255, 255, 0.28);
+  border-radius: 8px;
+  background: rgba(0, 212, 255, 0.05);
+}
+.metric-list > div {
+  display: grid;
+  grid-template-columns: 7.4rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0.7rem 0.95rem;
+  border-top: 1px solid rgba(0, 255, 255, 0.15);
+}
+.metric-list > div:first-child { border-top: 0; }
+.metric-list dt {
+  font-family: 'Orbitron', monospace;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  white-space: nowrap;
+}
+.metric-list dd { margin: 0; font-size: 0.8rem; line-height: 1.4; color: #cbd5e1; }
+.metric-list.green { border-color: rgba(0, 255, 136, 0.35); background: rgba(0, 255, 136, 0.05); }
+.metric-list.green > div { border-top-color: rgba(0, 255, 136, 0.18); }
+.metric-list.green dt { color: var(--success-green); }
