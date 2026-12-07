@@ -1,0 +1,11 @@
+{
+  "name": "dipesh-officialwebsite",
+  "private": true,
+  "description": "Build step for the portfolio site: compiles the Tailwind classes used in index.html.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.input.css -o ./assets/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
