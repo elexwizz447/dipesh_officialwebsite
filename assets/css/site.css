@@ -374,3 +374,23 @@
   transition: background 0.2s ease;
 }
 .pub-btn:hover { background: var(--accent-cyan); }
+
+/* ---------- Publications: in-preparation group ---------- */
+.pub-subheading {
+  margin: 0.9rem 0 0.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(0, 255, 255, 0.12);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: var(--warning-amber);
+}
+.pub-tag-prep { border-color: var(--warning-amber); color: var(--warning-amber); }
+.pub-status {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--warning-amber);
+  border-radius: 4px;
+  color: var(--warning-amber);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+}
