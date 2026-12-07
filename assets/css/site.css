@@ -422,3 +422,61 @@
 .metric-list.green { border-color: rgba(0, 255, 136, 0.35); background: rgba(0, 255, 136, 0.05); }
 .metric-list.green > div { border-top-color: rgba(0, 255, 136, 0.18); }
 .metric-list.green dt { color: var(--success-green); }
+
+/* ---------- Ending: graduate research vision + call to action ---------- */
+.vision-section { padding-bottom: 3rem; }
+.vision-figure { margin: 0; }
+.vision-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
+  cursor: zoom-in;
+}
+.vision-cta {
+  margin-top: 2rem;
+  padding: 1.6rem 1.5rem;
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  border-radius: 12px;
+  background: #06121e;
+  text-align: center;
+}
+.vision-question { margin: 0 0 1.2rem; font-size: 1.25rem; font-weight: 600; color: #e6f7ff; line-height: 1.4; }
+.vision-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem 1.2rem; }
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 15rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.cta-primary { background: var(--primary-blue); color: #000; box-shadow: 0 0 18px rgba(0, 212, 255, 0.35); }
+.cta-primary:hover { background: var(--accent-cyan); }
+.cta-secondary { border: 1px solid var(--accent-cyan); color: var(--accent-cyan); background: transparent; }
+.cta-secondary:hover { background: rgba(0, 255, 255, 0.12); }
+.cta-small { min-width: 0; padding: 0.6rem 1.1rem; font-size: 0.72rem; }
+
+.open-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem 1.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.open-row p { margin: 0; }
+@media (max-width: 640px) {
+  .vision-question { font-size: 1.05rem; }
+  .cta-btn { width: 100%; min-width: 0; }
+}
+.cta-icon { width: 1.15em; height: 1.15em; margin-right: 0.55rem; fill: currentColor; flex: 0 0 auto; }
