@@ -480,3 +480,17 @@
   .cta-btn { width: 100%; min-width: 0; }
 }
 .cta-icon { width: 1.15em; height: 1.15em; margin-right: 0.55rem; fill: currentColor; flex: 0 0 auto; }
+.vision-actions { align-items: flex-start; }
+.cta-stack { display: flex; flex-direction: column; align-items: center; gap: 0.55rem; }
+.cta-mail {
+  font-size: 0.95rem;
+  color: #e6f7ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(0, 255, 255, 0.5);
+  text-underline-offset: 4px;
+  word-break: break-all;
+}
+.cta-mail:hover { color: var(--accent-cyan); }
+@media (max-width: 640px) { .cta-stack { width: 100%; } }
+.cta-mail { font-size: 1rem; }
+@media (max-width: 640px) { .cta-btn { font-size: 0.74rem; padding: 0.85rem 0.9rem; } }

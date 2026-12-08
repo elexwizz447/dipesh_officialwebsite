@@ -1757,7 +1757,7 @@
               <figcaption><b>2. Cell analysis.</b> Capacity, resistance and self-discharge on a battery cycler.</figcaption>
             </figure>
             <figure class="media-tile chart">
-              <img loading="lazy" decoding="async" src="./graphics/web/bil_sorter-800.webp" srcset="./graphics/web/bil_sorter-800.webp 800w, ./graphics/web/bil_sorter-1600.webp 1040w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="345" alt="Sorter output for a typical cell, showing the logistic-regression score" onclick="openModal('./graphics/bil_sorter_animation.gif', 'Step 3: first-pass sorter. A typical cell ageing from 200 to 3,000 equivalent full cycles')">
+              <img loading="lazy" decoding="async" src="./graphics/web/bil_sorter-800.webp" srcset="./graphics/web/bil_sorter-800.webp 800w, ./graphics/web/bil_sorter-1600.webp 1040w" sizes="(max-width: 640px) 92vw, 420px" width="800" height="345" alt="Sorter output for a typical cell, showing the trained model's score" onclick="openModal('./graphics/bil_sorter_animation.gif', 'Step 3: first-pass sorter. A typical cell ageing from 200 to 3,000 equivalent full cycles')">
               <figcaption><b>3. Sorting.</b> A two-stage model decides reuse, retest or recycle. Tap to see a cell age.</figcaption>
             </figure>
             <figure class="media-tile">
@@ -1771,7 +1771,7 @@
             <div class="flow-arrow" aria-hidden="true">→</div>
             <div class="flow-box warn"><span class="orbitron">STAGE 1: SAFETY GATE</span>Fixed rule. Severe over-discharge or fast self-discharge goes straight to recycling.</div>
             <div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-box"><span class="orbitron">STAGE 2: LOGISTIC REGRESSION</span>Scores the cells that pass</div>
+            <div class="flow-box"><span class="orbitron">STAGE 2: MODEL TRAINING</span>A trained model scores the cells that pass</div>
             <div class="flow-arrow" aria-hidden="true">→</div>
             <div class="flow-out">
               <span class="out reuse orbitron">REUSE</span><small>cleared for second life</small>
@@ -3428,7 +3428,10 @@
       <div class="vision-cta">
         <p class="vision-question">Interested in discussing graduate research or potential supervision?</p>
         <div class="vision-actions">
-          <a href="mailto:official.dipesh.poudel@gmail.com?subject=Discussing%20graduate%20research%20and%20supervision" class="cta-btn cta-primary orbitron"><svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.2 19.6 7H4.4zM20 8.3l-7.4 5.1a1 1 0 0 1-1.2 0L4 8.3V17h16V8.3z"/></svg>Discuss Graduate Research</a>
+          <div class="cta-stack">
+            <a href="mailto:official.dipesh.poudel@gmail.com?subject=Discussing%20graduate%20research%20and%20supervision" class="cta-btn cta-primary orbitron"><svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.2 19.6 7H4.4zM20 8.3l-7.4 5.1a1 1 0 0 1-1.2 0L4 8.3V17h16V8.3z"/></svg>Discuss Graduate Research</a>
+            <a href="mailto:official.dipesh.poudel@gmail.com" class="cta-mail">official.dipesh.poudel@gmail.com</a>
+          </div>
           <a href="./assets/Dipesh_Poudel_CV.pdf" download="Dipesh_Poudel_CV.pdf" class="cta-btn cta-secondary orbitron">Download CV &darr;</a>
         </div>
       </div>
@@ -3868,5 +3871,7 @@
     });
   </script>
 
+  <!-- Visitor counter: GoatCounter (no cookies). Dashboard: https://dipesh-poudel.goatcounter.com -->
+  <script data-goatcounter="https://dipesh-poudel.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
