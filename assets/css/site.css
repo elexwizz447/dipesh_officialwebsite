@@ -494,3 +494,52 @@
 @media (max-width: 640px) { .cta-stack { width: 100%; } }
 .cta-mail { font-size: 1rem; }
 @media (max-width: 640px) { .cta-btn { font-size: 0.74rem; padding: 0.85rem 0.9rem; } }
+
+/* ---------- About / introduction ---------- */
+.about-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  padding: 2rem;
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  border-radius: 14px;
+  background: #06121e;
+  box-shadow: 0 0 34px rgba(0, 212, 255, 0.12);
+}
+@media (min-width: 1024px) {
+  .about-card { grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 2.6rem; padding: 2.4rem 2.6rem; }
+}
+.about-glance {
+  padding: 1.3rem 1.3rem 0.6rem;
+  border: 1px solid rgba(0, 255, 136, 0.35);
+  border-radius: 10px;
+  background: rgba(0, 255, 136, 0.04);
+  align-self: start;
+}
+.about-glance-title { margin-bottom: 0.9rem; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--success-green); }
+.about-facts { margin: 0; }
+.about-facts > div { padding: 0.6rem 0; border-top: 1px solid rgba(0, 255, 136, 0.15); }
+.about-facts > div:first-child { border-top: 0; padding-top: 0; }
+.about-facts dt { font-size: 0.64rem; letter-spacing: 0.14em; color: var(--warning-amber); margin-bottom: 0.15rem; }
+.about-facts dd { margin: 0; font-size: 0.88rem; line-height: 1.4; color: #e5e7eb; }
+.about-text p { margin: 0 0 1.05rem; font-size: 1.02rem; line-height: 1.7; color: #d1d5db; }
+.about-text strong { color: #ffffff; font-weight: 600; }
+.about-text .about-lead { font-size: 1.15rem; color: #eef8ff; }
+.about-text .about-invite {
+  margin-top: 1.3rem;
+  padding: 0.9rem 1.1rem;
+  border-left: 3px solid var(--accent-cyan);
+  background: rgba(0, 212, 255, 0.07);
+  border-radius: 0 8px 8px 0;
+  color: #e6f7ff;
+  font-style: italic;
+}
+.about-actions { display: flex; flex-wrap: wrap; gap: 0.8rem 1rem; margin-top: 1.4rem; }
+@media (max-width: 640px) {
+  .about-card { padding: 1.2rem; }
+  .about-text p { font-size: 0.95rem; }
+  .about-text .about-lead { font-size: 1.02rem; }
+}
+.edu-subjects { margin-top: 0.5rem; }
+.edu-subjects .chip { border-color: rgba(0, 212, 255, 0.45); background: rgba(0, 212, 255, 0.07); color: #e0f7ff; }
+@media (max-width: 1023px) { .about-glance { order: 2; } }
