@@ -495,58 +495,8 @@
 .cta-mail { font-size: 1rem; }
 @media (max-width: 640px) { .cta-btn { font-size: 0.74rem; padding: 0.85rem 0.9rem; } }
 
-/* ---------- About / introduction ---------- */
-.about-card {
-  position: relative;
-  width: 100%;
-  padding: 3rem 3.4rem 2.8rem;
-  border: 2px solid rgba(0, 212, 255, 0.75);
-  border-radius: 16px;
-  background: linear-gradient(180deg, #0a1a2a 0%, #07131f 100%);
-  box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.15), 0 0 40px rgba(0, 212, 255, 0.18);
-  overflow: hidden;
-}
-.about-card::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 4px;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--success-green));
-}
-.about-text { width: 100%; }
-.about-text p {
-  margin: 0;
-  padding: 1.5rem 0;
-  border-top: 1px solid rgba(0, 212, 255, 0.18);
-  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif;
-  font-size: 1.12rem;
-  line-height: 1.8;
-  font-weight: 400;
-  letter-spacing: 0.005em;
-  color: #e6edf5;
-}
-.about-text p:first-child { border-top: 0; padding-top: 0; }
-.about-text strong { color: #7fe3ff; font-weight: 600; }
-.about-text .about-lead {
-  font-size: 1.3rem;
-  line-height: 1.7;
-  color: #ffffff;
-}
-.about-text .about-invite {
-  margin-top: 0.4rem;
-  padding: 1.2rem 1.4rem;
-  border-top: 0;
-  border-left: 4px solid var(--success-green);
-  border-radius: 0 10px 10px 0;
-  background: rgba(0, 255, 136, 0.08);
-  color: #f0fff8;
-  font-weight: 500;
-}
-@media (max-width: 640px) {
-  .about-card { padding: 2rem 1.2rem 1.6rem; border-radius: 12px; }
-  .about-text p { font-size: 1.02rem; line-height: 1.75; padding: 1.2rem 0; }
-  .about-text .about-lead { font-size: 1.12rem; }
-  .about-text .about-invite { padding: 1rem 1.05rem; }
-}
+/* ---------- Degree card: core subjects ---------- */
 .edu-subjects { margin-top: 0.5rem; }
 .edu-subjects .chip { border-color: rgba(0, 212, 255, 0.45); background: rgba(0, 212, 255, 0.07); color: #e0f7ff; }
+/* no empty band under the last card of a block */
+.research-block > .project-card:last-child { margin-bottom: 0; }
