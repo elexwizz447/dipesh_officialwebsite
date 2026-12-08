@@ -494,3 +494,56 @@
 @media (max-width: 640px) { .cta-stack { width: 100%; } }
 .cta-mail { font-size: 1rem; }
 @media (max-width: 640px) { .cta-btn { font-size: 0.74rem; padding: 0.85rem 0.9rem; } }
+
+/* ---------- About / introduction ---------- */
+.about-card {
+  position: relative;
+  width: 100%;
+  padding: 2.8rem 3.4rem 2.6rem;
+  border: 1px solid rgba(0, 212, 255, 0.4);
+  border-radius: 14px;
+  background: #06121e;
+  box-shadow: 0 0 34px rgba(0, 212, 255, 0.12);
+  overflow: hidden;
+}
+.about-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-cyan), var(--success-green));
+}
+.about-text { width: 100%; }
+.about-text p {
+  margin: 0 0 1.3rem;
+  font-size: 1.32rem;
+  line-height: 1.7;
+  font-weight: 400;
+  color: #e3e9f0;
+  text-wrap: pretty;
+}
+.about-text strong { color: #8fe9ff; font-weight: 600; }
+.about-text .about-lead {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: #ffffff;
+  padding-bottom: 1.4rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+}
+.about-text .about-invite {
+  margin: 1.8rem 0 0;
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--success-green);
+  border-radius: 0 10px 10px 0;
+  background: rgba(0, 255, 136, 0.06);
+  color: #effff7;
+}
+@media (max-width: 640px) {
+  .about-card { padding: 1.9rem 1.25rem 1.5rem; }
+  .about-text p { font-size: 1.1rem; line-height: 1.6; }
+  .about-text .about-lead { font-size: 1.22rem; }
+  .about-text .about-invite { padding: 0.95rem 1rem; }
+}
+.edu-subjects { margin-top: 0.5rem; }
+.edu-subjects .chip { border-color: rgba(0, 212, 255, 0.45); background: rgba(0, 212, 255, 0.07); color: #e0f7ff; }

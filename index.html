@@ -886,6 +886,7 @@
   <!-- ====================== NAVIGATION ====================== -->
   <nav class="nav-container">
     <div class="nav-links">
+      <a href="#about" class="nav-item orbitron">ABOUT</a>
       <a href="#education" class="nav-item orbitron">EDUCATION</a>
       <a href="#aerospace" class="nav-item orbitron">RESEARCH</a>
       <a href="#internship" class="nav-item orbitron">EXPERIENCE</a>
@@ -962,7 +963,7 @@
           </a>
         </div>
 
-        <a href="#education" class="hero-scroll orbitron" aria-label="Scroll down">
+        <a href="#about" class="hero-scroll orbitron" aria-label="Scroll down">
           <span>SCROLL</span>
           <span class="hero-scroll-arrow"></span>
         </a>
@@ -1341,6 +1342,24 @@
   </style>
 
 
+  <!-- ====================== ABOUT / INTRODUCTION ====================== -->
+  <section id="about" class="section">
+    <div class="max-w-7xl mx-auto" style="width:100%">
+      <h2 class="orbitron text-4xl font-bold text-center mb-12">
+        <span class="status-indicator status-active"></span>ABOUT ME
+      </h2>
+
+      <div class="about-card">
+        <div class="about-text">
+          <p class="about-lead">I&#39;m an Electrical Engineering graduate (2026) from Tribhuvan University&#39;s Institute of Engineering, Pashchimanchal Campus, and an IOE Merit Scholarship recipient. My research focuses on <strong>battery energy storage systems (BESS), renewable energy sources (RES) and power systems</strong>, and how they integrate into modern power grids.</p>
+          <p>I&#39;m a founding member of <strong>Fully Charged Nepal</strong>, a social enterprise working on second-life EV batteries, the circular economy and electric mobility. With support from the UNDP Nepal GCRU Project, I proposed and helped establish the <strong>Battery Innovation Lab</strong>, the first R&amp;D facility of its kind in our Department of Electrical Engineering, where I lead the research team.</p>
+          <p>Beyond the lab, I&#39;ve led teams to wins at national hackathons and a US Embassy-supported startup competition, and run robotics and STEM workshops in community schools. Since May 2026, I&#39;ve led the electrical department on the contractor&#39;s side of the <strong>140 MW Tanahu Hydropower Project</strong>, which is building Nepal&#39;s largest concrete gravity dam.</p>
+          <p class="about-invite">I&#39;m looking to build genuine research collaborations in energy storage, renewable integration and power systems. If that sounds like your work, I&#39;d love to hear from you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ====================== EDUCATION / SCHOLARSHIPS / FUNDING ====================== -->
   <section id="education" class="section">
     <div class="max-w-7xl mx-auto" style="width:100%">
@@ -1372,9 +1391,13 @@
               <h4 class="edu-title orbitron">B.E. Electrical Engineering</h4>
               <p class="edu-institution">Institute of Engineering — Pashchimanchal Campus</p>
               <div class="edu-divider"></div>
-              <p class="edu-award orbitron">IOE Merit Entrance Scholarship</p>
-              <p class="edu-note">Top 10% nationwide in the IOE entrance examination, held for the full four-year programme. Graduated with 74.2% (First Division), among the top five in the batch.</p>
-              <p class="edu-note"><strong>Thesis:</strong> Virtual synchronous machine control of a battery-backed grid-forming inverter. Supervisor: Asst. Prof. Sandeep Dhami.</p>
+              <p class="edu-award orbitron">CORE SUBJECTS</p>
+              <div class="chip-row edu-subjects">
+                <span class="chip">Power System Analysis</span>
+                <span class="chip">Control System</span>
+                <span class="chip">High Voltage Engineering</span>
+                <span class="chip">Power Plant Design</span>
+              </div>
             </div>
           </div>
 
@@ -1794,14 +1817,6 @@
                 <figure class="carousel-item chart">
                   <img loading="lazy" decoding="async" src="./graphics/web/fig12-800.webp" srcset="./graphics/web/fig12-800.webp 800w, ./graphics/web/fig12-1600.webp 1600w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="533" alt="Second-life degradation trajectories for four end uses" onclick="openModal('./graphics/web/fig12-1600.webp', 'Trajectories for four end uses, each with its own retirement threshold')">
                   <figcaption class="slide-cap">Trajectories for four end uses (EV rickshaw, peak-shaving storage, telecom backup, solar street lighting), each with its own retirement threshold.</figcaption>
-                </figure>
-                <figure class="carousel-item chart">
-                  <img loading="lazy" decoding="async" src="./graphics/web/lfp_vs_nmc_soh-800.webp" srcset="./graphics/web/lfp_vs_nmc_soh-800.webp 800w, ./graphics/web/lfp_vs_nmc_soh-1600.webp 1536w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="533" alt="State of health against cycles for LFP and NMC cells" onclick="openModal('./graphics/web/lfp_vs_nmc_soh-1600.webp', 'LFP keeps a higher state of health for longer than NMC, with a later knee point')">
-                  <figcaption class="slide-cap">Why LFP: it holds its state of health longer than NMC, with a later knee point, which suits stationary second life.</figcaption>
-                </figure>
-                <figure class="carousel-item chart">
-                  <img loading="lazy" decoding="async" src="./graphics/web/lfp_ocv_soc-800.webp" srcset="./graphics/web/lfp_ocv_soc-800.webp 800w, ./graphics/web/lfp_ocv_soc-1600.webp 936w" sizes="(max-width: 768px) 92vw, 50vw" width="800" height="409" alt="Open-circuit voltage against state of charge for an NMC and an LFP cell" onclick="openModal('./graphics/web/lfp_ocv_soc-1600.webp', 'OCV vs SOC for an LG MJ1 (NMC) and a CATL 280 Ah (LFP) cell. Plot: Dipesh Poudel')">
-                  <figcaption class="slide-cap">The problem: an LFP cell's voltage barely moves between 20% and 80% charge, so we use ICA, HPPC, relaxation and DC resistance tests instead.</figcaption>
                 </figure>
               </div>
               <button onclick="slideCarousel('research-carousel', -1)" class="carousel-btn prev" aria-label="Previous slide">‹</button>
@@ -3447,6 +3462,7 @@
       </div>
 
       <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#aerospace">Research</a>
         <a href="#internship">Experience</a>
