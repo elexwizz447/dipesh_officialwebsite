@@ -498,9 +498,8 @@
 /* ---------- About / introduction ---------- */
 .about-card {
   position: relative;
-  max-width: 60rem;
-  margin: 0 auto;
-  padding: 2.8rem 3.2rem 2.4rem;
+  width: 100%;
+  padding: 2.8rem 3.4rem 2.6rem;
   border: 1px solid rgba(0, 212, 255, 0.4);
   border-radius: 14px;
   background: #06121e;
@@ -514,18 +513,18 @@
   height: 3px;
   background: linear-gradient(90deg, var(--accent-cyan), var(--success-green));
 }
-.about-text { max-width: 46rem; margin: 0 auto; }
+.about-text { width: 100%; }
 .about-text p {
   margin: 0 0 1.3rem;
-  font-size: 1.24rem;
-  line-height: 1.65;
+  font-size: 1.32rem;
+  line-height: 1.7;
   font-weight: 400;
   color: #e3e9f0;
   text-wrap: pretty;
 }
 .about-text strong { color: #8fe9ff; font-weight: 600; }
 .about-text .about-lead {
-  font-size: 1.45rem;
+  font-size: 1.6rem;
   line-height: 1.6;
   color: #ffffff;
   padding-bottom: 1.4rem;
@@ -539,7 +538,6 @@
   border-radius: 0 10px 10px 0;
   background: rgba(0, 255, 136, 0.06);
   color: #effff7;
-  text-wrap: balance;
 }
 @media (max-width: 640px) {
   .about-card { padding: 1.9rem 1.25rem 1.5rem; }
