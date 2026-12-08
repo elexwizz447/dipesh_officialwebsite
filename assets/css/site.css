@@ -496,7 +496,15 @@
 @media (max-width: 640px) { .cta-btn { font-size: 0.74rem; padding: 0.85rem 0.9rem; } }
 
 /* ---------- Degree card: core subjects ---------- */
-.edu-subjects { margin-top: 0.5rem; }
-.edu-subjects .chip { border-color: rgba(0, 212, 255, 0.45); background: rgba(0, 212, 255, 0.07); color: #e0f7ff; }
+.edu-subjects-label { margin: 12px 0 6px; font-size: 0.7rem; letter-spacing: 0.16em; color: var(--warning-amber); }
+.edu-subjects { margin: 0; padding: 0; list-style: none; }
+.edu-subjects li { font-size: 0.92rem; line-height: 1.65; color: #d6e2ea; }
 /* no empty band under the last card of a block */
 .research-block > .project-card:last-child { margin-bottom: 0; }
+/* hero focus line: keep each area whole; on phones break before the last one */
+#hero .hs-item { white-space: nowrap; }
+#hero .hs-br { display: none; }
+@media (max-width: 640px) {
+  #hero .hs-sep-last { display: none; }
+  #hero .hs-br { display: inline; }
+}
